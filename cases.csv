@@ -1,0 +1,26 @@
+case_id,symptoms,conditions,allergies,age,pregnancy,expected_guideline
+C001,"fever 38.5°C, sore throat, difficulty swallowing, swollen lymph nodes",none,none,28,no,strep pharyngitis diagnosis
+C002,"chest pain, shortness of breath, cough with yellow sputum, fever 39°C",smoking history,none,45,no,bacterial pneumonia diagnosis
+C003,"dry cough, fatigue, low-grade fever 37.8°C, body aches, nasal congestion",none,none,35,no,viral upper respiratory infection diagnosis
+C004,"frontal headache, facial pain over sinuses, thick nasal discharge, fever 38.2°C",allergic rhinitis,pollen,52,no,bacterial sinusitis diagnosis
+C005,"high fever 39.5°C, muscle aches, chills, headache, dry cough, fatigue",none,none,29,no,influenza diagnosis
+C006,"right lower abdominal pain, nausea, vomiting, low-grade fever 37.9°C",none,none,41,no,acute appendicitis diagnosis
+C007,"persistent cough, unintentional weight loss 10 lbs, fatigue, night sweats",smoking history,none,67,no,suspected lung malignancy diagnosis
+C008,"joint pain in hands and feet, morning stiffness >1 hour, fatigue",family history autoimmune,none,33,no,rheumatoid arthritis diagnosis
+C009,"chest tightness, palpitations, shortness of breath with exertion, fatigue",hypertension,none,55,no,cardiac condition diagnosis
+C010,"severe headache, neck stiffness, photophobia, fever 39.8°C, nausea",none,none,19,no,meningitis emergency treatment
+C011,"red itchy rash on arms and torso, mild swelling",eczema,latex,38,no,allergic reaction management
+C012,"progressive shortness of breath, ankle swelling, fatigue, orthopnea",heart disease,none,72,no,heart failure treatment
+C013,"burning with urination, frequent urination, pelvic pain, cloudy urine",none,none,26,no,UTI antibiotic therapy
+C014,"lower back pain radiating to right leg, numbness in foot",none,none,48,no,sciatica conservative management
+C015,"severe cramping abdominal pain, diarrhea, blood in stool, weight loss",family history IBD,none,31,no,inflammatory bowel disease evaluation
+C016,"fever 38.9°C, chills, fatigue, headache, muscle pain",none,none,24,yes,pregnancy-safe influenza treatment
+C017,"nausea, vomiting, abdominal cramping, diarrhea",none,shellfish,22,no,gastroenteritis supportive care
+C018,"severe chest pain radiating to left arm, sweating, nausea",diabetes,none,58,no,myocardial infarction emergency
+C019,"difficulty breathing, wheezing, chest tightness, cough",asthma,dust mites,31,no,asthma exacerbation treatment
+C020,"skin rash, hives, difficulty breathing, swelling of face",none,penicillin,26,no,anaphylaxis emergency treatment
+C021,"vaginal discharge, itching, burning, pelvic pain",none,none,29,no,vaginal infection treatment
+C022,"ear pain, hearing loss, discharge from ear, fever 38.1°C",none,none,8,no,otitis media antibiotic therapy
+C023,"severe abdominal pain, nausea, vomiting, fever 38.7°C",none,none,34,yes,pregnancy-compatible pain management
+C024,"persistent fatigue, weight gain, cold intolerance, dry skin",none,iodine,42,no,hypothyroidism evaluation
+C025,"tremor, anxiety, weight loss, palpitations, heat intolerance",none,none,28,no,hyperthyroidism evaluation

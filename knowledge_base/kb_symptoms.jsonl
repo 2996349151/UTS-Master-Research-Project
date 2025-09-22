@@ -1,0 +1,161 @@
+{"symptom_id": "S0001", "name": "Fever", "synonyms": ["Pyrexia", "High temperature"], "category": "general", "indications": [{"type": "threshold", "metric": "temperature_c", "op": ">=", "value": 38.0, "unit": "°C", "note": "adult fever"}, {"type": "descriptor", "phrase": "feels hot/shivering"}]}
+{"symptom_id": "S0002", "name": "Chills", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "shivering/rigors"}]}
+{"symptom_id": "S0003", "name": "Fatigue", "synonyms": ["Tiredness"], "category": "general", "indications": [{"type": "descriptor", "phrase": "persistent lack of energy"}]}
+{"symptom_id": "S0004", "name": "Weight loss", "synonyms": [], "category": "general", "indications": [{"type": "threshold", "metric": "weight_change_kg", "op": "<=", "value": -5, "unit": "kg", "note": "~3 months"}]}
+{"symptom_id": "S0005", "name": "Weight gain", "synonyms": [], "category": "general", "indications": [{"type": "threshold", "metric": "weight_change_kg", "op": ">=", "value": 5, "unit": "kg", "note": "~3 months"}]}
+{"symptom_id": "S0006", "name": "Night sweats", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "drenching night sweats"}]}
+{"symptom_id": "S0007", "name": "Poor oral intake", "synonyms": ["Decreased appetite"], "category": "general", "indications": [{"type": "descriptor", "phrase": "reduced fluid/food intake"}]}
+{"symptom_id": "S0008", "name": "Thirst", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "increased thirst"}]}
+{"symptom_id": "S0009", "name": "Headache", "synonyms": ["Cephalgia"], "category": "neuro", "indications": [{"type": "subtype", "label": "Tension-type", "clues": ["bilateral", "pressing", "no nausea"]}, {"type": "subtype", "label": "Migraine", "clues": ["unilateral", "throbbing", "photophobia", "phonophobia", "± aura"]}]}
+{"symptom_id": "S0010", "name": "Dizziness", "synonyms": [], "category": "neuro", "indications": [{"type": "subtype", "label": "Vertigo", "clues": ["spinning", "worse with head movement"]}, {"type": "subtype", "label": "Presyncope", "clues": ["lightheadedness"]}]}
+{"symptom_id": "S0011", "name": "Syncope", "synonyms": ["Fainting"], "category": "neuro", "indications": [{"type": "descriptor", "phrase": "transient loss of consciousness with spontaneous recovery"}]}
+{"symptom_id": "S0012", "name": "Confusion", "synonyms": ["Altered mental status"], "category": "neuro", "indications": [{"type": "descriptor", "phrase": "disorientation, impaired attention"}]}
+{"symptom_id": "S0013", "name": "Irritability", "synonyms": [], "category": "psy", "indications": [{"type": "descriptor", "phrase": "easily annoyed/restless"}]}
+{"symptom_id": "S0014", "name": "Anxiety symptoms", "synonyms": [], "category": "psy", "indications": [{"type": "descriptor", "phrase": "excessive worry, autonomic arousal"}]}
+{"symptom_id": "S0015", "name": "Low mood", "synonyms": ["Depressive symptoms"], "category": "psy", "indications": [{"type": "descriptor", "phrase": "sadness/anhedonia ≥ 2 weeks"}]}
+{"symptom_id": "S0016", "name": "Sleep difficulty", "synonyms": ["Insomnia"], "category": "psy", "indications": [{"type": "descriptor", "phrase": "initiation/maintenance issues"}]}
+{"symptom_id": "S0017", "name": "Cough", "synonyms": ["Tussis"], "category": "respiratory", "indications": [{"type": "subtype", "label": "Dry", "clues": ["non-productive"]}, {"type": "subtype", "label": "Productive", "clues": ["sputum present"]}]}
+{"symptom_id": "S0018", "name": "Shortness of breath", "synonyms": ["Dyspnea"], "category": "respiratory", "indications": [{"type": "threshold", "metric": "resp_rate", "op": ">=", "value": 20, "unit": "/min", "note": "adult tachypnea"}]}
+{"symptom_id": "S0019", "name": "Chest pain", "synonyms": [], "category": "cardio", "indications": [{"type": "subtype", "label": "Typical angina", "clues": ["exertional pressure", "relieved by rest"]}, {"type": "subtype", "label": "Pleuritic", "clues": ["sharp", "worse with inspiration"]}]}
+{"symptom_id": "S0020", "name": "Chest tightness", "synonyms": [], "category": "respiratory", "indications": [{"type": "descriptor", "phrase": "constricting sensation in chest"}]}
+{"symptom_id": "S0021", "name": "Sputum green", "synonyms": [], "category": "respiratory", "indications": [{"type": "descriptor", "phrase": "purulent green sputum"}]}
+{"symptom_id": "S0022", "name": "Sore throat", "synonyms": ["Throat pain"], "category": "ENT", "indications": [{"type": "descriptor", "phrase": "pain on swallowing"}]}
+{"symptom_id": "S0023", "name": "Runny nose", "synonyms": ["Rhinorrhea"], "category": "ENT", "indications": [{"type": "descriptor", "phrase": "watery nasal discharge"}]}
+{"symptom_id": "S0024", "name": "Nasal congestion", "synonyms": ["Blocked nose"], "category": "ENT", "indications": [{"type": "descriptor", "phrase": "obstructed nasal airflow"}]}
+{"symptom_id": "S0025", "name": "Wheezing", "synonyms": [], "category": "respiratory", "indications": [{"type": "descriptor", "phrase": "musical expiratory sounds"}]}
+{"symptom_id": "S0026", "name": "Hemoptysis", "synonyms": ["Coughing blood"], "category": "respiratory", "indications": [{"type": "descriptor", "phrase": "blood in sputum"}]}
+{"symptom_id": "S0027", "name": "Loss of smell", "synonyms": ["Anosmia"], "category": "ENT", "indications": [{"type": "descriptor", "phrase": "reduced/absent smell"}]}
+{"symptom_id": "S0028", "name": "Abdominal pain", "synonyms": [], "category": "gi", "indications": [{"type": "subtype", "label": "Epigastric", "clues": ["upper central pain"]}, {"type": "subtype", "label": "RLQ", "clues": ["right lower quadrant"]}, {"type": "subtype", "label": "RUQ", "clues": ["right upper quadrant"]}]}
+{"symptom_id": "S0029", "name": "Nausea", "synonyms": [], "category": "gi", "indications": [{"type": "descriptor", "phrase": "queasiness, urge to vomit"}]}
+{"symptom_id": "S0030", "name": "Vomiting", "synonyms": ["Emesis"], "category": "gi", "indications": [{"type": "threshold", "metric": "episodes_per_day", "op": ">=", "value": 1}]}
+{"symptom_id": "S0031", "name": "Diarrhea", "synonyms": [], "category": "gi", "indications": [{"type": "threshold", "metric": "stools_per_day", "op": ">=", "value": 3}]}
+{"symptom_id": "S0032", "name": "Bloody stool", "synonyms": ["Hematochezia"], "category": "gi", "indications": [{"type": "descriptor", "phrase": "visible red blood"}]}
+{"symptom_id": "S0033", "name": "Black stool", "synonyms": ["Melena"], "category": "gi", "indications": [{"type": "descriptor", "phrase": "tarry black stool"}]}
+{"symptom_id": "S0034", "name": "Bloating", "synonyms": [], "category": "gi", "indications": [{"type": "descriptor", "phrase": "abdominal distension"}]}
+{"symptom_id": "S0035", "name": "Heartburn", "synonyms": [], "category": "gi", "indications": [{"type": "descriptor", "phrase": "retrosternal burning after meals"}]}
+{"symptom_id": "S0036", "name": "Dysuria", "synonyms": ["Painful urination"], "category": "gu", "indications": [{"type": "descriptor", "phrase": "burning with urination"}]}
+{"symptom_id": "S0037", "name": "Urinary frequency", "synonyms": [], "category": "gu", "indications": [{"type": "descriptor", "phrase": "voiding more often than usual"}]}
+{"symptom_id": "S0038", "name": "Urgency (urine)", "synonyms": [], "category": "gu", "indications": [{"type": "descriptor", "phrase": "sudden compelling urge to void"}]}
+{"symptom_id": "S0039", "name": "Flank pain", "synonyms": [], "category": "gu", "indications": [{"type": "descriptor", "phrase": "pain at costovertebral angle/flank"}]}
+{"symptom_id": "S0040", "name": "Hematuria", "synonyms": ["Blood in urine"], "category": "gu", "indications": [{"type": "descriptor", "phrase": "red/brown urine or dipstick positive"}]}
+{"symptom_id": "S0041", "name": "No urination", "synonyms": ["Anuria"], "category": "gu", "indications": [{"type": "descriptor", "phrase": "no urine output"}]}
+{"symptom_id": "S0042", "name": "Photophobia", "synonyms": [], "category": "neuro", "indications": [{"type": "descriptor", "phrase": "light sensitivity"}]}
+{"symptom_id": "S0043", "name": "Phonophobia", "synonyms": [], "category": "neuro", "indications": [{"type": "descriptor", "phrase": "sound sensitivity"}]}
+{"symptom_id": "S0044", "name": "Seizure", "synonyms": ["Convulsion"], "category": "neuro", "indications": [{"type": "subtype", "label": "Generalized tonic-clonic", "clues": ["stiffening", "rhythmic jerks", "postictal confusion"]}]}
+{"symptom_id": "S0045", "name": "Rash", "synonyms": ["Skin eruption"], "category": "derm", "indications": [{"type": "subtype", "label": "Maculopapular", "clues": ["flat/red with small bumps"]}, {"type": "subtype", "label": "Vesicular", "clues": ["fluid-filled blisters"]}, {"type": "subtype", "label": "Urticarial", "clues": ["itchy wheals"]}]}
+{"symptom_id": "S0046", "name": "Itching", "synonyms": ["Pruritus"], "category": "derm", "indications": [{"type": "descriptor", "phrase": "urge to scratch"}]}
+{"symptom_id": "S0047", "name": "Jaundice", "synonyms": [], "category": "derm", "indications": [{"type": "descriptor", "phrase": "yellow skin/sclera"}]}
+{"symptom_id": "S0048", "name": "Back pain", "synonyms": [], "category": "msk", "indications": [{"type": "descriptor", "phrase": "lumbar pain"}, {"type": "subtype", "label": "Red flags", "clues": ["neurologic deficit", "saddle anesthesia", "incontinence", "fever", "weight loss"]}]}
+{"symptom_id": "S0049", "name": "Joint pain", "synonyms": ["Arthralgia"], "category": "msk", "indications": [{"type": "subtype", "label": "Inflammatory", "clues": ["morning stiffness > 60 min", "swelling", "warmth"]}, {"type": "subtype", "label": "Mechanical", "clues": ["worse with activity", "better with rest"]}]}
+{"symptom_id": "S0050", "name": "Joint swelling", "synonyms": [], "category": "msk", "indications": [{"type": "descriptor", "phrase": "visible joint effusion/swelling"}]}
+{"symptom_id": "S0051", "name": "Muscle pain", "synonyms": ["Myalgia"], "category": "msk", "indications": [{"type": "descriptor", "phrase": "localized or generalized muscle pain"}]}
+{"symptom_id": "S0052", "name": "Palpitations", "synonyms": [], "category": "cardio", "indications": [{"type": "descriptor", "phrase": "awareness of heartbeat"}]}
+{"symptom_id": "S0053", "name": "Rapid heartbeat", "synonyms": ["Tachycardia"], "category": "cardio", "indications": [{"type": "threshold", "metric": "heart_rate", "op": ">=", "value": 100, "unit": "/min", "note": "adult"}]}
+{"symptom_id": "S0054", "name": "Low blood pressure", "synonyms": ["Hypotension"], "category": "cardio", "indications": [{"type": "threshold", "metric": "systolic_bp", "op": "<", "value": 90, "unit": "mmHg", "note": "adult"}]}
+{"symptom_id": "S0055", "name": "Orthopnea", "synonyms": [], "category": "cardio", "indications": [{"type": "descriptor", "phrase": "dyspnea when lying flat, relief when sitting"}]}
+{"symptom_id": "S0056", "name": "Paroxysmal nocturnal dyspnea", "synonyms": [], "category": "cardio", "indications": [{"type": "descriptor", "phrase": "sudden nighttime breathlessness"}]}
+{"symptom_id": "S0057", "name": "Chest pressure", "synonyms": [], "category": "cardio", "indications": [{"type": "descriptor", "phrase": "heavy pressure-like chest sensation"}]}
+{"symptom_id": "S0058", "name": "Increased thirst", "synonyms": ["Polydipsia"], "category": "endo", "indications": [{"type": "descriptor", "phrase": "excessive thirst"}]}
+{"symptom_id": "S0059", "name": "Frequent urination", "synonyms": ["Polyuria"], "category": "endo", "indications": [{"type": "threshold", "metric": "urine_volume_L_per_day", "op": ">=", "value": 3.0, "unit": "L/day"}]}
+{"symptom_id": "S0060", "name": "Increased hunger", "synonyms": ["Polyphagia"], "category": "endo", "indications": [{"type": "descriptor", "phrase": "markedly increased appetite"}]}
+{"symptom_id": "S0061", "name": "Persistent high fever", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "persistent high fever present"}]}
+{"symptom_id": "S0062", "name": "Facial pain", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "facial pain present"}]}
+{"symptom_id": "S0063", "name": "Eye swelling", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "eye swelling present"}]}
+{"symptom_id": "S0064", "name": "Severe headache", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "severe headache present"}]}
+{"symptom_id": "S0065", "name": "Difficulty breathing", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "difficulty breathing present"}]}
+{"symptom_id": "S0066", "name": "Drooling", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "drooling present"}]}
+{"symptom_id": "S0067", "name": "Muffled voice", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "muffled voice present"}]}
+{"symptom_id": "S0068", "name": "Severe breathlessness", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "severe breathlessness present"}]}
+{"symptom_id": "S0069", "name": "Cyanosis", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "cyanosis present"}]}
+{"symptom_id": "S0070", "name": "Inability to speak full sentences", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "inability to speak full sentences present"}]}
+{"symptom_id": "S0071", "name": "Exhaustion", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "exhaustion present"}]}
+{"symptom_id": "S0072", "name": "Low-grade Fever", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "low-grade fever present"}]}
+{"symptom_id": "S0073", "name": "Severe dehydration", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "severe dehydration present"}]}
+{"symptom_id": "S0074", "name": "Persistent vomiting", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "persistent vomiting present"}]}
+{"symptom_id": "S0075", "name": "Epigastric pain", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "epigastric pain present"}]}
+{"symptom_id": "S0076", "name": "Severe abdominal pain", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "severe abdominal pain present"}]}
+{"symptom_id": "S0077", "name": "RLQ abdominal pain", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "rlq abdominal pain present"}]}
+{"symptom_id": "S0078", "name": "Loss of appetite", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "loss of appetite present"}]}
+{"symptom_id": "S0079", "name": "Guarding", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "guarding present"}]}
+{"symptom_id": "S0080", "name": "Rebound tenderness", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "rebound tenderness present"}]}
+{"symptom_id": "S0081", "name": "Peritonitis signs", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "peritonitis signs present"}]}
+{"symptom_id": "S0082", "name": "RUQ abdominal pain", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "ruq abdominal pain present"}]}
+{"symptom_id": "S0083", "name": "Severe persistent pain", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "severe persistent pain present"}]}
+{"symptom_id": "S0084", "name": "Suprapubic pain", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "suprapubic pain present"}]}
+{"symptom_id": "S0085", "name": "Penile discharge", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "penile discharge present"}]}
+{"symptom_id": "S0086", "name": "Testicular pain", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "testicular pain present"}]}
+{"symptom_id": "S0087", "name": "Severe unilateral headache", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "severe unilateral headache present"}]}
+{"symptom_id": "S0088", "name": "Aura with vision loss", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "aura with vision loss present"}]}
+{"symptom_id": "S0089", "name": "Debilitating pain", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "debilitating pain present"}]}
+{"symptom_id": "S0090", "name": "No nausea", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "no nausea present"}]}
+{"symptom_id": "S0091", "name": "Not worse with activity", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "not worse with activity present"}]}
+{"symptom_id": "S0092", "name": "Neurological deficits", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "neurological deficits present"}]}
+{"symptom_id": "S0093", "name": "Neck stiffness", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "neck stiffness present"}]}
+{"symptom_id": "S0094", "name": "Purpuric rash", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "purpuric rash present"}]}
+{"symptom_id": "S0095", "name": "Vertigo", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "vertigo present"}]}
+{"symptom_id": "S0096", "name": "Falls", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "falls present"}]}
+{"symptom_id": "S0097", "name": "Persistent neurologic deficits", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "persistent neurologic deficits present"}]}
+{"symptom_id": "S0098", "name": "Shortness of breath on exertion", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "shortness of breath on exertion present"}]}
+{"symptom_id": "S0099", "name": "Rest pain > 20 min", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "rest pain > 20 min present"}]}
+{"symptom_id": "S0100", "name": "Sweating", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "sweating present"}]}
+{"symptom_id": "S0101", "name": "Leg swelling", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "leg swelling present"}]}
+{"symptom_id": "S0102", "name": "Rest dyspnea", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "rest dyspnea present"}]}
+{"symptom_id": "S0103", "name": "Hypoxia", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "hypoxia present"}]}
+{"symptom_id": "S0104", "name": "Pleuritic chest pain", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "pleuritic chest pain present"}]}
+{"symptom_id": "S0105", "name": "Shock", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "shock present"}]}
+{"symptom_id": "S0106", "name": "Blurred vision", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "blurred vision present"}]}
+{"symptom_id": "S0107", "name": "Recurrent infections", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "recurrent infections present"}]}
+{"symptom_id": "S0108", "name": "Slow-healing sores", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "slow-healing sores present"}]}
+{"symptom_id": "S0109", "name": "Heat intolerance", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "heat intolerance present"}]}
+{"symptom_id": "S0110", "name": "Tremor", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "tremor present"}]}
+{"symptom_id": "S0111", "name": "Atrial fibrillation (palpitations)", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "atrial fibrillation (palpitations) present"}]}
+{"symptom_id": "S0112", "name": "Agitation", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "agitation present"}]}
+{"symptom_id": "S0113", "name": "Heart failure signs", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "heart failure signs present"}]}
+{"symptom_id": "S0114", "name": "Cold intolerance", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "cold intolerance present"}]}
+{"symptom_id": "S0115", "name": "Constipation", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "constipation present"}]}
+{"symptom_id": "S0116", "name": "Dry skin", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "dry skin present"}]}
+{"symptom_id": "S0117", "name": "Hoarseness", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "hoarseness present"}]}
+{"symptom_id": "S0118", "name": "Myxedema (severe)", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "myxedema (severe) present"}]}
+{"symptom_id": "S0119", "name": "Bradycardia", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "bradycardia present"}]}
+{"symptom_id": "S0120", "name": "Hypothermia", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "hypothermia present"}]}
+{"symptom_id": "S0121", "name": "Dry mouth", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "dry mouth present"}]}
+{"symptom_id": "S0122", "name": "Reduced urination", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "reduced urination present"}]}
+{"symptom_id": "S0123", "name": "Dark yellow urine", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "dark yellow urine present"}]}
+{"symptom_id": "S0124", "name": "Muscle cramps", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "muscle cramps present"}]}
+{"symptom_id": "S0125", "name": "Sunken eyes", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "sunken eyes present"}]}
+{"symptom_id": "S0126", "name": "Rapid breathing", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "rapid breathing present"}]}
+{"symptom_id": "S0127", "name": "Skin tenting", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "skin tenting present"}]}
+{"symptom_id": "S0128", "name": "Angioedema with airway compromise", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "angioedema with airway compromise present"}]}
+{"symptom_id": "S0129", "name": "Localized to exposure area", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "localized to exposure area present"}]}
+{"symptom_id": "S0130", "name": "Widespread severe blistering", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "widespread severe blistering present"}]}
+{"symptom_id": "S0131", "name": "Pain", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "pain present"}]}
+{"symptom_id": "S0132", "name": "Ophthalmic involvement", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "ophthalmic involvement present"}]}
+{"symptom_id": "S0133", "name": "Severe neuralgia", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "severe neuralgia present"}]}
+{"symptom_id": "S0134", "name": "Worse with movement", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "worse with movement present"}]}
+{"symptom_id": "S0135", "name": "Better with rest", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "better with rest present"}]}
+{"symptom_id": "S0136", "name": "Neurologic deficit", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "neurologic deficit present"}]}
+{"symptom_id": "S0137", "name": "Saddle anesthesia", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "saddle anesthesia present"}]}
+{"symptom_id": "S0138", "name": "Incontinence", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "incontinence present"}]}
+{"symptom_id": "S0139", "name": "Knee pain", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "knee pain present"}]}
+{"symptom_id": "S0140", "name": "Joint stiffness", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "joint stiffness present"}]}
+{"symptom_id": "S0141", "name": "Crepitus", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "crepitus present"}]}
+{"symptom_id": "S0142", "name": "Worse with activity", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "worse with activity present"}]}
+{"symptom_id": "S0143", "name": "Red hot joint", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "red hot joint present"}]}
+{"symptom_id": "S0144", "name": "Severe swelling with fever", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "severe swelling with fever present"}]}
+{"symptom_id": "S0145", "name": "Foot pain", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "foot pain present"}]}
+{"symptom_id": "S0146", "name": "Redness", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "redness present"}]}
+{"symptom_id": "S0147", "name": "Severe pain at night", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "severe pain at night present"}]}
+{"symptom_id": "S0148", "name": "Tophi (advanced)", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "tophi (advanced) present"}]}
+{"symptom_id": "S0149", "name": "Restlessness", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "restlessness present"}]}
+{"symptom_id": "S0150", "name": "Panic attacks", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "panic attacks present"}]}
+{"symptom_id": "S0151", "name": "Impaired daily functioning", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "impaired daily functioning present"}]}
+{"symptom_id": "S0152", "name": "Anhedonia", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "anhedonia present"}]}
+{"symptom_id": "S0153", "name": "Appetite loss", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "appetite loss present"}]}
+{"symptom_id": "S0154", "name": "Suicidal ideation", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "suicidal ideation present"}]}
+{"symptom_id": "S0155", "name": "Psychomotor retardation", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "psychomotor retardation present"}]}
+{"symptom_id": "S0156", "name": "Severe dyspnea", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "severe dyspnea present"}]}
+{"symptom_id": "S0157", "name": "Severe anemia", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "severe anemia present"}]}
+{"symptom_id": "S0158", "name": "Organ failure", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "organ failure present"}]}
+{"symptom_id": "S0159", "name": "Dark urine", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "dark urine present"}]}
+{"symptom_id": "S0160", "name": "Severe jaundice", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "severe jaundice present"}]}
+{"symptom_id": "S0161", "name": "Confusion (encephalopathy)", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "confusion (encephalopathy) present"}]}

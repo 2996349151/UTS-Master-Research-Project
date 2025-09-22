@@ -1,0 +1,13 @@
+{
+  "claim_id": "uuid",
+  "role": "doctor",
+  "hypothesis": "primary diagnostic assessment or disease identification",
+  "rationale": "detailed diagnostic reasoning based on symptoms and evidence",
+  "evidence": [
+    {"src":"<source_id_from_knowledge_base>","quote":"relevant diagnostic information","level":"A|B|C"}
+  ],
+  "assumptions": ["clinical assumptions made for diagnosis"],
+  "constraints": ["diagnostic limitations or uncertain factors"],
+  "risk_score": 0.0,
+  "conf_score": 0.0
+}
