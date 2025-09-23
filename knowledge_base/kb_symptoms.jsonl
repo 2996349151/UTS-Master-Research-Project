@@ -159,3 +159,35 @@
 {"symptom_id": "S0159", "name": "Dark urine", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "dark urine present"}]}
 {"symptom_id": "S0160", "name": "Severe jaundice", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "severe jaundice present"}]}
 {"symptom_id": "S0161", "name": "Confusion (encephalopathy)", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "confusion (encephalopathy) present"}]}
+{"symptom_id": "S0162", "name": "Ear pain", "synonyms": [], "category": "ENT", "indications": [{"type": "descriptor", "phrase": "ear pain"}]}
+{"symptom_id": "S0163", "name": "Hearing loss", "synonyms": [], "category": "ENT", "indications": [{"type": "descriptor", "phrase": "hearing loss"}]}
+{"symptom_id": "S0164", "name": "Severe ear pain", "synonyms": [], "category": "ENT", "indications": [{"type": "descriptor", "phrase": "severe ear pain"}]}
+{"symptom_id": "S0165", "name": "Fever > 39°C", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "fever > 39°c"}]}
+{"symptom_id": "S0166", "name": "Ear discharge", "synonyms": [], "category": "ENT", "indications": [{"type": "descriptor", "phrase": "ear discharge"}]}
+{"symptom_id": "S0167", "name": "Severe swelling", "synonyms": [], "category": "msk", "indications": [{"type": "descriptor", "phrase": "severe swelling"}]}
+{"symptom_id": "S0168", "name": "Orbital swelling", "synonyms": [], "category": "msk", "indications": [{"type": "descriptor", "phrase": "orbital swelling"}]}
+{"symptom_id": "S0169", "name": "Severe throat pain", "synonyms": [], "category": "ENT", "indications": [{"type": "descriptor", "phrase": "severe throat pain"}]}
+{"symptom_id": "S0170", "name": "Swelling", "synonyms": [], "category": "msk", "indications": [{"type": "descriptor", "phrase": "swelling"}]}
+{"symptom_id": "S0171", "name": "Rapid spread", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "rapid spread"}]}
+{"symptom_id": "S0172", "name": "Systemic toxicity", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "systemic toxicity"}]}
+{"symptom_id": "S0173", "name": "Localized redness", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "localized redness"}]}
+{"symptom_id": "S0174", "name": "Extensive blistering", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "extensive blistering"}]}
+{"symptom_id": "S0175", "name": "Superinfection", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "superinfection"}]}
+{"symptom_id": "S0176", "name": "Hematemesis", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "hematemesis"}]}
+{"symptom_id": "S0177", "name": "Severe pain", "synonyms": [], "category": "msk", "indications": [{"type": "descriptor", "phrase": "severe pain"}]}
+{"symptom_id": "S0178", "name": "Severe weight loss", "synonyms": [], "category": "endo", "indications": [{"type": "descriptor", "phrase": "severe weight loss"}]}
+{"symptom_id": "S0179", "name": "Bleeding", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "bleeding"}]}
+{"symptom_id": "S0180", "name": "Severe colicky pain", "synonyms": [], "category": "msk", "indications": [{"type": "descriptor", "phrase": "severe colicky pain"}]}
+{"symptom_id": "S0181", "name": "Pelvic pain", "synonyms": [], "category": "msk", "indications": [{"type": "descriptor", "phrase": "pelvic pain"}]}
+{"symptom_id": "S0182", "name": "Vaginal discharge", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "vaginal discharge"}]}
+{"symptom_id": "S0183", "name": "Dyspareunia", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "dyspareunia"}]}
+{"symptom_id": "S0184", "name": "Severe illness", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "severe illness"}]}
+{"symptom_id": "S0185", "name": "Eyelid pain", "synonyms": [], "category": "ENT", "indications": [{"type": "descriptor", "phrase": "eyelid pain"}]}
+{"symptom_id": "S0186", "name": "Eyelid swelling", "synonyms": [], "category": "ENT", "indications": [{"type": "descriptor", "phrase": "eyelid swelling"}]}
+{"symptom_id": "S0187", "name": "Severe eyelid swelling", "synonyms": [], "category": "ENT", "indications": [{"type": "descriptor", "phrase": "severe eyelid swelling"}]}
+{"symptom_id": "S0188", "name": "Red eyes", "synonyms": [], "category": "ENT", "indications": [{"type": "descriptor", "phrase": "red eyes"}]}
+{"symptom_id": "S0189", "name": "Discharge", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "discharge"}]}
+{"symptom_id": "S0190", "name": "Vision loss", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "vision loss"}]}
+{"symptom_id": "S0191", "name": "Dry cough", "synonyms": [], "category": "respiratory", "indications": [{"type": "descriptor", "phrase": "dry cough"}]}
+{"symptom_id": "S0192", "name": "Increased sputum", "synonyms": [], "category": "respiratory", "indications": [{"type": "descriptor", "phrase": "increased sputum"}]}
+{"symptom_id": "S0193", "name": "PND", "synonyms": [], "category": "general", "indications": [{"type": "descriptor", "phrase": "pnd"}]}

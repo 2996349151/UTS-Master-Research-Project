@@ -1,0 +1,1 @@
+cases.csv is a database, so the agent will check patient previous cases and then search the kb

@@ -1,258 +1,57 @@
 [
   {
-    "case_id": "C006",
+    "case_id": "C001",
     "response": {
-      "claim_id": "claim_2025-09-22-0001",
+      "claim_id": "7e3e3e2a-3cf5-4aa0-9f4b-8f0d2f10a7f3",
       "role": "doctor",
-      "hypothesis": "Undifferentiated acute right-lower-quadrant abdominal pain with nausea, vomiting, and low-grade fever; specific disease etiology cannot be determined within the current knowledge base.",
-      "rationale": "The patient’s presentation maps directly to multiple symptom entries in the knowledge base: RLQ abdominal pain (S0077), nausea (S0029), vomiting (S0030), and low-grade fever (S0072). However, the only diseases available in the disease knowledge base (D0029, D0122, D0123, D0124) describe nonspecific lumbar pain, which does not align with the patient’s right-lower-quadrant abdominal pain and gastrointestinal symptoms. Therefore, a specific disease diagnosis or differential cannot be derived from the provided disease entries, and the case remains an undifferentiated acute abdominal pain syndrome within this KB. Given the clustering of abdominal pain with fever and vomiting, the overall risk is assessed as moderate, but confidence is limited due to the absence of relevant disease entities in the KB.",
+      "hypothesis": "Most likely D0004 (Group A streptococcal pharyngitis); differentials: D0002 (Influenza), D0022 (Meningitis, unlikely).",
+      "rationale": "The presentation of sore throat (S0022) with fever aligns closely with D0004, which is described as causing sudden-onset throat pain and fever and is typically without cough. The reported temperature (38.5°C) is best approximated by S0072 (Low-grade Fever) within the available symptom categories. Swollen lymph nodes are not explicitly coded, but may correspond to nonspecific swelling with fever (S0144). D0002 is less consistent because its hallmark features include myalgia and cough, which are not reported. D0022 is unlikely given the absence of headache and neck stiffness noted as typical features.",
       "evidence": [
         {
-          "src": "S0077",
-          "quote": "RLQ abdominal pain",
+          "src": "D0004",
+          "quote": "Group A streptococcal infection of the pharynx causing sudden-onset throat pain and fever, typically without cough.",
           "level": "A"
         },
         {
-          "src": "S0029",
-          "quote": "Nausea",
-          "level": "A"
-        },
-        {
-          "src": "S0030",
-          "quote": "Vomiting",
+          "src": "S0022",
+          "quote": "Sore throat",
           "level": "A"
         },
         {
           "src": "S0072",
           "quote": "Low-grade Fever",
-          "level": "A"
-        },
-        {
-          "src": "D0029",
-          "quote": "Nonspecific lumbar pain without serious pathology.",
-          "level": "C"
-        },
-        {
-          "src": "D0122",
-          "quote": "Nonspecific lumbar pain without serious pathology.",
-          "level": "C"
-        },
-        {
-          "src": "D0123",
-          "quote": "Nonspecific lumbar pain without serious pathology.",
-          "level": "C"
-        },
-        {
-          "src": "D0124",
-          "quote": "Nonspecific lumbar pain without serious pathology.",
-          "level": "C"
-        }
-      ],
-      "assumptions": [
-        "Acute onset of symptoms (not explicitly stated).",
-        "No urinary, flank, or back pain reported beyond what is provided.",
-        "Pregnancy is negative as stated.",
-        "Hemodynamic instability is not reported."
-      ],
-      "constraints": [
-        "Disease KB contains only entries for nonspecific lumbar pain, which do not match abdominal symptomatology.",
-        "Symptom KB provides labels without diagnostic linkages to diseases.",
-        "No laboratory, imaging, or physical exam findings provided."
-      ],
-      "risk_score": 0.6,
-      "conf_score": 0.28
-    }
-  },
-  {
-    "case_id": "C007",
-    "response": {
-      "claim_id": "b1a3d6f0-9f7c-4c0a-9b2a-5a4d3ec2a1f9",
-      "role": "doctor",
-      "hypothesis": "Syndromic assessment: cluster of S0017 (Cough), S0004 (Weight loss), S0006 (Night sweats), and S0003 (Fatigue). The provided knowledge base lacks disease (Dxxxx) entities and mappings; therefore, no disease-ID–based differential diagnosis can be generated.",
-      "rationale": "The patient’s presentation aligns with four documented symptoms in the provided knowledge base (cough, weight loss, night sweats, fatigue). However, the knowledge base includes only symptom entries without any disease entities or symptom–disease links. Consequently, an evidence-based differential diagnosis citing disease IDs (Dxxxx) cannot be produced from the provided sources.",
-      "evidence": [
-        {
-          "src": "S0017",
-          "quote": "Cough",
-          "level": "A"
-        },
-        {
-          "src": "S0004",
-          "quote": "Weight loss",
-          "level": "A"
-        },
-        {
-          "src": "S0006",
-          "quote": "Night sweats",
-          "level": "A"
-        },
-        {
-          "src": "S0003",
-          "quote": "Fatigue",
-          "level": "A"
-        }
-      ],
-      "assumptions": [
-        "Symptoms are persistent as described by the patient.",
-        "Weight loss is unintentional (10 lbs).",
-        "No pregnancy; no reported allergies.",
-        "Smoking history is present (contextual, not represented in the KB).",
-        "No additional symptoms (e.g., fever) were reported beyond those listed."
-      ],
-      "constraints": [
-        "The provided knowledge base contains symptom entries only and no disease IDs (Dxxxx) or symptom–disease mappings.",
-        "Direct quotes are limited to symptom labels; no expanded definitions or severity criteria are available.",
-        "Unable to construct an evidence-based differential diagnosis with disease IDs due to absent disease content in the KB.",
-        "Risk assessment is limited and cannot be fully evidence-linked within the provided KB."
-      ],
-      "risk_score": 0.7,
-      "conf_score": 0.25
-    }
-  },
-  {
-    "case_id": "C020",
-    "response": {
-      "claim_id": "claim-8f2f6b4e-6429-4f77-9e0e-9e7f9b4b9b62",
-      "role": "doctor",
-      "hypothesis": "High-risk systemic allergic reaction with airway involvement (anaphylaxis spectrum) — disease IDs not available in provided knowledge base",
-      "rationale": "The presentation includes cutaneous findings and respiratory compromise consistent with a severe allergic process. The knowledge base lists the reported features: S0045 \"Rash\" aligns with the patient's skin rash/hives; S0065 \"Difficulty breathing\" directly matches the reported dyspnea; and S0063 \"Eye swelling\" is used as a proxy for facial swelling. While these co-occurring symptoms strongly suggest a systemic allergic reaction with potential airway involvement, the provided knowledge base does not include disease entities (no D-codes) or mappings from symptoms to diseases, limiting the ability to name specific diagnoses with IDs. Therefore, the primary assessment is a high-risk allergic reaction on the anaphylaxis spectrum based on the symptom cluster.",
-      "evidence": [
-        {
-          "src": "S0045",
-          "quote": "Rash",
-          "level": "A"
-        },
-        {
-          "src": "S0065",
-          "quote": "Difficulty breathing",
-          "level": "A"
-        },
-        {
-          "src": "S0063",
-          "quote": "Eye swelling",
-          "level": "B"
-        }
-      ],
-      "assumptions": [
-        "Hives are encompassed under S0045 \"Rash\".",
-        "Facial swelling includes periorbital involvement approximated by S0063 \"Eye swelling\".",
-        "Symptoms occurred in temporal proximity, suggesting a single acute process.",
-        "No alternative causes (e.g., trauma, infection) are contributing to the swelling and respiratory symptoms, as none are reported."
-      ],
-      "constraints": [
-        "No disease entries (D-codes) provided in the knowledge base; cannot cite specific disease IDs or disease definitions.",
-        "Symptom entries are labels without descriptive context or severity mapping, limiting pathophysiologic interpretation.",
-        "No timing, trigger exposure, vitals, or physical exam details available to refine diagnostic likelihood.",
-        "Cannot use external medical knowledge beyond the provided symptom list."
-      ],
-      "risk_score": 0.95,
-      "conf_score": 0.45
-    }
-  },
-  {
-    "case_id": "C013",
-    "response": {
-      "claim_id": "claim_2025-09-22_UTS_001",
-      "role": "doctor",
-      "hypothesis": "Unspecified urinary symptom complex suggestive of lower urinary tract involvement based on frequent urination and pelvic pain (approximated to suprapubic pain). No matching disease entity is available in the knowledge base; existing disease entries (nonspecific lumbar pain) do not explain the urinary symptoms.",
-      "rationale": "The patient's presentation includes frequent urination, which directly matches a listed urinary symptom, and pelvic pain that likely corresponds to suprapubic pain in the knowledge base. These features collectively point to a lower urinary tract symptom pattern. The knowledge base lacks any urinary tract disease entities to assign a specific diagnosis, and the only available diseases concern nonspecific lumbar pain, which do not align with the patient's urinary complaints.",
-      "evidence": [
-        {
-          "src": "Symptom KB - S0059",
-          "quote": "Frequent urination",
-          "level": "A"
-        },
-        {
-          "src": "Symptom KB - S0084",
-          "quote": "Suprapubic pain",
           "level": "B"
         },
         {
-          "src": "Symptom KB - S0039",
-          "quote": "Flank pain",
+          "src": "S0144",
+          "quote": "Severe swelling with fever",
           "level": "C"
         },
         {
-          "src": "Disease KB - D0029",
-          "quote": "Nonspecific lumbar pain without serious pathology.",
-          "level": "A"
-        }
-      ],
-      "assumptions": [
-        "Patient-reported pelvic pain is localized to the suprapubic area (mapped to S0084).",
-        "Burning with urination (dysuria) and cloudy urine are present but not represented in the knowledge base.",
-        "No flank pain, fever, or systemic symptoms were reported in the query."
-      ],
-      "constraints": [
-        "Knowledge base lacks urinary tract disease entities; only nonspecific lumbar pain diseases are available.",
-        "Key reported symptoms (burning with urination, cloudy urine) are not listed in the symptom knowledge base.",
-        "No laboratory or imaging data provided to refine diagnostic specificity."
-      ],
-      "risk_score": 0.35,
-      "conf_score": 0.28
-    }
-  },
-  {
-    "case_id": "C010",
-    "response": {
-      "claim_id": "c9a1f6b2-3f8a-4b3a-8f29-7f6a1f2c9d11",
-      "role": "doctor",
-      "hypothesis": "Acute meningitis (D0085) is the leading consideration.",
-      "rationale": "The patient presents with fever (39.8°C), severe headache, neck stiffness, photophobia, and nausea. These findings, especially the combination of S0064, S0093, and S0042 alongside S0001, are most compatible with an infectious meningeal process. The knowledge base describes D0085 as inflammation of the meninges that is often infectious, aligning with the presence of fever. Primary headache disorders such as D0079 (recurrent with sensory sensitivities) and D0015 (bilateral pressing quality) are considered but are less consistent with the current febrile, systemic presentation.",
-      "evidence": [
-        {
-          "src": "Disease KB - D0085",
-          "quote": "Inflammation of the meninges (often infectious).",
+          "src": "D0002",
+          "quote": "Acute contagious viral illness of the respiratory tract with abrupt systemic symptoms and prominent fever, myalgia and cough.",
           "level": "B"
         },
         {
-          "src": "Symptom KB - S0064",
-          "quote": "Severe headache",
-          "level": "A"
-        },
-        {
-          "src": "Symptom KB - S0093",
-          "quote": "Neck stiffness",
-          "level": "A"
-        },
-        {
-          "src": "Symptom KB - S0042",
-          "quote": "Photophobia",
-          "level": "A"
-        },
-        {
-          "src": "Symptom KB - S0001",
-          "quote": "Fever",
-          "level": "A"
-        },
-        {
-          "src": "Symptom KB - S0029",
-          "quote": "Nausea",
-          "level": "A"
-        },
-        {
-          "src": "Disease KB - D0079",
-          "quote": "Recurrent primary headache disorder with sensory sensitivities.",
-          "level": "C"
-        },
-        {
-          "src": "Disease KB - D0015",
-          "quote": "Primary headache with bilateral pressing quality.",
+          "src": "D0022",
+          "quote": "Inflammation of the meninges, commonly infectious, presenting with fever, headache and neck stiffness, sometimes photophobia and altered status.",
           "level": "C"
         }
       ],
       "assumptions": [
-        "Fever measured at 39.8°C corresponds to the presence of S0001 (Fever).",
-        "Onset is acute in a previously healthy 19-year-old with no chronic conditions.",
-        "No additional respiratory, urinary, or focal neurological symptoms were reported beyond those listed."
+        "Absence of cough and myalgia is assumed due to not being reported.",
+        "A temperature of 38.5°C is categorized under S0072 (Low-grade Fever) given available options.",
+        "‘Swollen lymph nodes’ is approximated by S0144 (Severe swelling with fever) due to lack of a specific lymphadenopathy entry.",
+        "‘Sore throat’ is taken as equivalent to throat pain referenced in D0004."
       ],
       "constraints": [
-        "Knowledge base provides limited symptom–disease mappings; disease entries are brief.",
-        "No explicit linkage in the knowledge base between D0085 and specific symptoms like neck stiffness or photophobia.",
-        "Duration of fever is not specified; cannot categorize as persistent (S0061) based on provided data."
+        "Knowledge base lacks explicit symptom IDs for dysphagia/odynophagia and lymphadenopathy.",
+        "Fever categorization in the knowledge base does not precisely match 38.5°C.",
+        "No direct knowledge base linkage between swollen lymph nodes and D0004.",
+        "Patient report does not specify presence or absence of cough, myalgia, headache, or neck stiffness."
       ],
-      "risk_score": 0.92,
-      "conf_score": 0.62
+      "risk_score": 0.3,
+      "conf_score": 0.65
     }
   }
 ]
