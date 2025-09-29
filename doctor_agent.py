@@ -12,11 +12,11 @@ import numpy as np
 
 
 class DoctorAgent:
-    def __init__(self, prompt_file="doctor_prompt.txt", knowledge_base_path="knowledge_base", api_key_env="OPENAI_API_KEY"):
+    def __init__(self, prompt_file="doctor_prompt.txt", knowledge_base_path="knowledge_base"):
         self.doctor_prompt = ""
         self.response_schema = {}
         self.knowledge_base = KnowledgeBaseHandler(knowledge_base_path)
-        self.api_key = os.getenv(api_key_env, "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")
+        self.api_key = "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"
         openai.api_key = self.api_key
 
         # Load doctor prompt
@@ -111,3 +111,13 @@ class DoctorAgent:
             "doctor_prompt": "loaded" if self.doctor_prompt else "empty",
             "knowledge_base": self.knowledge_base.get_status()
         }
+
+    def process_case(self, case: dict) -> dict:
+        """Process a single case dictionary and return the parsed response."""
+        patient_query = f"Symptoms: {case.get('symptoms', '')}. Age: {case.get('age', '')}. Allergies: {case.get('allergies', '')}. Conditions: {case.get('conditions', '')}. Pregnancy: {case.get('pregnancy', '')}."
+        response = self.process_consultation(patient_query)
+        try:
+            parsed_response = json.loads(response)
+        except json.JSONDecodeError:
+            parsed_response = {"error": "Invalid JSON response", "raw_response": response}
+        return parsed_response

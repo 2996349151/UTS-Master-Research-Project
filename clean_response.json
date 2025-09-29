@@ -2,16 +2,11 @@
   {
     "case_id": "C001",
     "response": {
-      "claim_id": "7e3e3e2a-3cf5-4aa0-9f4b-8f0d2f10a7f3",
+      "claim_id": "2b89e3f2-3f6e-4a7e-a7a8-2b1f1f0f6a63",
       "role": "doctor",
-      "hypothesis": "Most likely D0004 (Group A streptococcal pharyngitis); differentials: D0002 (Influenza), D0022 (Meningitis, unlikely).",
-      "rationale": "The presentation of sore throat (S0022) with fever aligns closely with D0004, which is described as causing sudden-onset throat pain and fever and is typically without cough. The reported temperature (38.5°C) is best approximated by S0072 (Low-grade Fever) within the available symptom categories. Swollen lymph nodes are not explicitly coded, but may correspond to nonspecific swelling with fever (S0144). D0002 is less consistent because its hallmark features include myalgia and cough, which are not reported. D0022 is unlikely given the absence of headache and neck stiffness noted as typical features.",
+      "hypothesis": "Most likely streptococcal pharyngitis (D0004). Differentials: influenza (D0002), meningitis (D0022).",
+      "rationale": "A 28-year-old with sore throat (S0022) and 38.5°C fever consistent with low-grade fever (S0072). This pattern aligns with D0004, which features throat pain and fever and is typically without cough; no cough was reported. D0002 is less consistent because its hallmark symptoms include cough and myalgia, which were not reported. D0022 is unlikely because key features (headache, neck stiffness) were not reported. Overall severity appears moderate given fever and pharyngeal symptoms; risk remains for serious illness if meningeal signs develop.",
       "evidence": [
-        {
-          "src": "D0004",
-          "quote": "Group A streptococcal infection of the pharynx causing sudden-onset throat pain and fever, typically without cough.",
-          "level": "A"
-        },
         {
           "src": "S0022",
           "quote": "Sore throat",
@@ -20,17 +15,17 @@
         {
           "src": "S0072",
           "quote": "Low-grade Fever",
-          "level": "B"
+          "level": "A"
         },
         {
-          "src": "S0144",
-          "quote": "Severe swelling with fever",
-          "level": "C"
+          "src": "D0004",
+          "quote": "Group A streptococcal infection of the pharynx causing sudden-onset throat pain and fever, typically without cough.",
+          "level": "B"
         },
         {
           "src": "D0002",
           "quote": "Acute contagious viral illness of the respiratory tract with abrupt systemic symptoms and prominent fever, myalgia and cough.",
-          "level": "B"
+          "level": "C"
         },
         {
           "src": "D0022",
@@ -39,19 +34,1305 @@
         }
       ],
       "assumptions": [
-        "Absence of cough and myalgia is assumed due to not being reported.",
-        "A temperature of 38.5°C is categorized under S0072 (Low-grade Fever) given available options.",
-        "‘Swollen lymph nodes’ is approximated by S0144 (Severe swelling with fever) due to lack of a specific lymphadenopathy entry.",
-        "‘Sore throat’ is taken as equivalent to throat pain referenced in D0004."
+        "No cough, myalgia, headache, or neck stiffness were reported.",
+        "Fever 38.5°C is interpreted as low-grade fever (S0072).",
+        "Onset and severity of throat pain are not specified beyond 'sore throat'."
       ],
       "constraints": [
-        "Knowledge base lacks explicit symptom IDs for dysphagia/odynophagia and lymphadenopathy.",
-        "Fever categorization in the knowledge base does not precisely match 38.5°C.",
-        "No direct knowledge base linkage between swollen lymph nodes and D0004.",
-        "Patient report does not specify presence or absence of cough, myalgia, headache, or neck stiffness."
+        "Knowledge base lacks explicit symptom entries for 'swollen lymph nodes' and 'difficulty swallowing', limiting direct citation.",
+        "Symptom severity and duration are not fully characterized.",
+        "Only diseases and symptoms present in the provided knowledge base can be considered."
+      ],
+      "risk_score": 0.35,
+      "conf_score": 0.62
+    }
+  },
+  {
+    "case_id": "C002",
+    "response": {
+      "claim_id": "f8d3f5f4-9a3b-4a7c-8a1a-4f1a8f5b6e21",
+      "role": "doctor",
+      "hypothesis": "Primary diagnosis: Acute pneumonia (D0005). Differentials: Influenza (D0002), COVID-19 (D0033), Pulmonary tuberculosis (D0032).",
+      "rationale": "The constellation of high fever (39°C), cough producing yellow (assumed purulent) sputum, shortness of breath, and chest pain aligns most closely with acute pneumonia (D0005), which explicitly includes fever, cough, dyspnea, pleuritic chest pain, and purulent sputum. Viral etiologies such as influenza (D0002) and COVID-19 (D0033) commonly present with fever and cough but lack mention of purulent sputum in the knowledge base, making them less consistent with this presentation. Tuberculosis (D0032) is characterized as a chronic illness with prolonged cough and weight loss, which does not match the acute presentation described.",
+      "evidence": [
+        {
+          "src": "Disease KB - D0005",
+          "quote": "Acute infection of the lung parenchyma presenting with fever, cough and dyspnea, sometimes pleuritic chest pain and purulent sputum.",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0017",
+          "quote": "Cough",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0018",
+          "quote": "Shortness of breath",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0019",
+          "quote": "Chest pain",
+          "level": "A"
+        },
+        {
+          "src": "Disease KB - D0002",
+          "quote": "Acute contagious viral illness of the respiratory tract with abrupt systemic symptoms and prominent fever, myalgia and cough.",
+          "level": "B"
+        },
+        {
+          "src": "Disease KB - D0033",
+          "quote": "Respiratory illness due to SARS‑CoV‑2 ranging from asymptomatic to severe pneumonia; commonly presents with fever and cough.",
+          "level": "B"
+        },
+        {
+          "src": "Disease KB - D0032",
+          "quote": "Chronic Mycobacterium tuberculosis infection of the lungs with prolonged cough, systemic symptoms and weight loss.",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "Yellow sputum indicates purulent sputum.",
+        "Symptom onset is acute rather than chronic (no prolonged course reported).",
+        "No significant weight loss or chronic systemic symptoms are present."
+      ],
+      "constraints": [
+        "Duration of symptoms not specified, limiting distinction between acute and chronic processes.",
+        "No imaging, microbiology, or laboratory data provided to confirm etiology.",
+        "Knowledge base does not include a specific entry for fever as a symptom to cite directly.",
+        "Chest pain characteristics (pleuritic vs non-pleuritic) not described."
+      ],
+      "risk_score": 0.82,
+      "conf_score": 0.76
+    }
+  },
+  {
+    "case_id": "C003",
+    "response": {
+      "claim_id": "0e78fd9a-8a64-4f86-9b25-29ba5f21a6eb",
+      "role": "doctor",
+      "hypothesis": "Viral respiratory illness most consistent with Influenza (D0002) or COVID‑19 (D0033); bacterial pneumonia (D0005) and tuberculosis (D0032) are less likely.",
+      "rationale": "The presentation includes dry cough (S0191) and low‑grade fever (S0072) with body aches (assumed myalgia) and fatigue. This pattern aligns with D0002, which includes fever, myalgia, and cough, and with D0033, which commonly presents with fever and cough. Features that would raise concern for D0005 (dyspnea, purulent sputum, pleuritic pain) are not reported, and criteria suggestive of D0032 (prolonged cough, weight loss) are also not described. The lower temperature is more consistent with a mild course rather than persistent high fever.",
+      "evidence": [
+        {
+          "src": "S0191",
+          "quote": "Dry cough",
+          "level": "A"
+        },
+        {
+          "src": "S0072",
+          "quote": "Low-grade Fever",
+          "level": "A"
+        },
+        {
+          "src": "D0002",
+          "quote": "Acute contagious viral illness of the respiratory tract with abrupt systemic symptoms and prominent fever, myalgia and cough.",
+          "level": "B"
+        },
+        {
+          "src": "D0033",
+          "quote": "Respiratory illness due to SARS‑CoV‑2 ranging from asymptomatic to severe pneumonia; commonly presents with fever and cough.",
+          "level": "B"
+        },
+        {
+          "src": "D0005",
+          "quote": "Acute infection of the lung parenchyma presenting with fever, cough and dyspnea, sometimes pleuritic chest pain and purulent sputum.",
+          "level": "C"
+        },
+        {
+          "src": "D0032",
+          "quote": "Chronic Mycobacterium tuberculosis infection of the lungs with prolonged cough, systemic symptoms and weight loss.",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "Body aches correspond to myalgia referenced in D0002.",
+        "Absence of dyspnea, pleuritic chest pain, purulent sputum, prolonged cough, or weight loss is inferred from the patient report.",
+        "Fatigue and nasal congestion are considered nonspecific; nasal congestion is not directly represented in the symptom KB."
+      ],
+      "constraints": [
+        "Knowledge base lacks a specific entry for nasal congestion and fatigue.",
+        "No duration of cough provided, limiting assessment for chronicity relevant to D0032.",
+        "No confirmatory testing information available to distinguish D0002 from D0033."
+      ],
+      "risk_score": 0.35,
+      "conf_score": 0.62
+    }
+  },
+  {
+    "case_id": "C004",
+    "response": {
+      "claim_id": "3c5f5e94-83c6-4bf7-9c7e-b5b1f1f8d930",
+      "role": "doctor",
+      "hypothesis": "Primary: Acute bacterial rhinosinusitis (D0003). Differential: Meningitis (D0022) – lower likelihood but high risk; Migraine (D0020) – unlikely.",
+      "rationale": "Facial pain over the sinuses and thick nasal discharge align with D0003, which presents with facial pain and purulent nasal symptoms. Headache is present but non-specific. Fever and headache could fit D0022, but key features like neck stiffness, photophobia, or altered status are not reported. The pattern does not fit D0020, which emphasizes unilateral throbbing pain and sensory sensitivity. Lack of duration data limits certainty for D0003, which notes symptoms that persist or worsen.",
+      "evidence": [
+        {
+          "src": "Disease KB - D0003",
+          "quote": "Bacterial infection of the paranasal sinuses following viral URTI, presenting with facial pain and purulent nasal symptoms that persist or worsen.",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0062",
+          "quote": "Facial pain",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0009",
+          "quote": "Headache",
+          "level": "B"
+        },
+        {
+          "src": "Symptom KB - S0023",
+          "quote": "Runny nose",
+          "level": "B"
+        },
+        {
+          "src": "Disease KB - D0022",
+          "quote": "Inflammation of the meninges, commonly infectious, presenting with fever, headache and neck stiffness, sometimes photophobia and altered status.",
+          "level": "B"
+        },
+        {
+          "src": "Disease KB - D0020",
+          "quote": "Recurrent primary headache disorder with unilateral throbbing pain and sensory sensitivity; may have aura.",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "Thick nasal discharge is interpreted as aligning with 'purulent nasal symptoms' in D0003.",
+        "No duration of symptoms was provided; persistence/worsening is unknown.",
+        "No neurological signs (neck stiffness, photophobia, altered status) were reported; their absence is not confirmed."
+      ],
+      "constraints": [
+        "Knowledge base lacks a specific symptom entry for purulent nasal discharge; mapping to 'Runny nose' is inferential.",
+        "Duration is not specified, limiting confirmation of the D0003 criterion 'persist or worsen'.",
+        "Insufficient information on neck stiffness, photophobia, or altered status to fully assess D0022.",
+        "No diagnostic testing data available within the provided knowledge base."
+      ],
+      "risk_score": 0.56,
+      "conf_score": 0.64
+    }
+  },
+  {
+    "case_id": "C005",
+    "response": {
+      "claim_id": "9f4e8c22-7a93-4a3f-9f3a-2994a1d06ee5",
+      "role": "doctor",
+      "hypothesis": "Primary: Influenza (D0002). Differentials: COVID-19 (D0033), Pneumonia (D0005), Meningitis (D0022).",
+      "rationale": "The patient’s high fever (39.5°C) aligns with S0165 and S0001. The combination of prominent fever, myalgia (muscle aches), cough, headache, chills, and fatigue most closely matches D0002, which explicitly features prominent fever, myalgia, and cough. D0033 remains a strong alternative given the common presentation with fever and cough. D0005 is less likely in the absence of dyspnea, pleuritic chest pain, or purulent sputum, though fever and cough keep it on the differential. D0022 is less likely given the lack of neck stiffness, photophobia, or altered status despite fever and headache. Overall pattern favors influenza with moderate confidence; overlap with COVID-19 and early pneumonia contributes to diagnostic uncertainty.",
+      "evidence": [
+        {
+          "src": "Symptom KB - S0165",
+          "quote": "Fever > 39°C",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0001",
+          "quote": "Fever",
+          "level": "A"
+        },
+        {
+          "src": "Disease KB - D0002",
+          "quote": "Acute contagious viral illness of the respiratory tract with abrupt systemic symptoms and prominent fever, myalgia and cough.",
+          "level": "A"
+        },
+        {
+          "src": "Disease KB - D0033",
+          "quote": "Respiratory illness due to SARS‑CoV‑2 ranging from asymptomatic to severe pneumonia; commonly presents with fever and cough.",
+          "level": "B"
+        },
+        {
+          "src": "Disease KB - D0005",
+          "quote": "Acute infection of the lung parenchyma presenting with fever, cough and dyspnea, sometimes pleuritic chest pain and purulent sputum.",
+          "level": "C"
+        },
+        {
+          "src": "Disease KB - D0022",
+          "quote": "Inflammation of the meninges, commonly infectious, presenting with fever, headache and neck stiffness, sometimes photophobia and altered status.",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "Symptoms are acute in onset (not chronic).",
+        "No dyspnea, pleuritic chest pain, or purulent sputum reported.",
+        "No neck stiffness, photophobia, or altered mental status reported.",
+        "Cough is dry as stated; no sore throat reported."
+      ],
+      "constraints": [
+        "Knowledge base provides limited standalone symptom entries for cough, myalgia, headache, chills, and fatigue; reliance on disease descriptions for these features.",
+        "No diagnostic tests provided (e.g., PCR, imaging, labs) to distinguish between viral etiologies and pneumonia.",
+        "Overlap of fever and cough between D0002 and D0033 limits specificity."
+      ],
+      "risk_score": 0.45,
+      "conf_score": 0.7
+    }
+  },
+  {
+    "case_id": "C006",
+    "response": {
+      "claim_id": "f2a0d4f5-0f6a-4f3a-9c3a-2a4b6d6f8e91",
+      "role": "doctor",
+      "hypothesis": "Acute appendicitis (D0014) is most likely; differentials include cholecystitis (D0015), pancreatitis (D0016), viral gastroenteritis (D0012), and pyelonephritis (D0018).",
+      "rationale": "The patient’s right lower abdominal pain corresponds to RLQ abdominal pain (S0077) and aligns with D0014, which describes pain migrating to the right lower quadrant. Alternative causes are less consistent with the reported location and associated features in this knowledge base: D0015 emphasizes right upper quadrant pain, D0016 emphasizes epigastric pain radiating to the back, D0018 emphasizes flank pain with urinary symptoms, and D0012 emphasizes watery diarrhea with cramping. Low-grade fever (S0072) is present but not specific to a single diagnosis within the provided entries.",
+      "evidence": [
+        {
+          "src": "D0014",
+          "quote": "Inflammation of the vermiform appendix that typically migrates from periumbilical discomfort to right lower quadrant pain.",
+          "level": "A"
+        },
+        {
+          "src": "S0077",
+          "quote": "RLQ abdominal pain",
+          "level": "A"
+        },
+        {
+          "src": "S0072",
+          "quote": "Low-grade Fever",
+          "level": "B"
+        },
+        {
+          "src": "D0015",
+          "quote": "Inflammation of the gallbladder, commonly from cystic duct obstruction, presenting with right upper quadrant pain and systemic symptoms.",
+          "level": "B"
+        },
+        {
+          "src": "D0016",
+          "quote": "Inflammation of the pancreas causing acute epigastric pain often radiating to the back with nausea and vomiting.",
+          "level": "B"
+        },
+        {
+          "src": "D0012",
+          "quote": "Acute self-limited inflammation of the stomach and intestines due to viruses, causing vomiting and watery diarrhea with cramping.",
+          "level": "B"
+        },
+        {
+          "src": "D0018",
+          "quote": "Infection of the renal parenchyma presenting with fever and flank pain, often with accompanying lower urinary tract symptoms.",
+          "level": "B"
+        }
+      ],
+      "assumptions": [
+        "Patient’s pain is localized to the right lower quadrant (RLQ) and not the right upper quadrant, epigastric region, or flanks based on the history provided.",
+        "No watery diarrhea or lower urinary tract symptoms were reported.",
+        "Nausea and vomiting are present but not localized to a specific disease in the knowledge base beyond those described."
+      ],
+      "constraints": [
+        "Knowledge base entries are brief and do not link nausea/vomiting or fever directly to D0014.",
+        "No physical exam findings, labs, or imaging are available to further differentiate etiologies.",
+        "Symptom severity beyond low-grade fever and location is not fully characterized."
+      ],
+      "risk_score": 0.62,
+      "conf_score": 0.68
+    }
+  },
+  {
+    "case_id": "C007",
+    "response": {
+      "claim_id": "b9c4c2e0-2a0e-4c2e-9a36-d0a7a4f3b6d2",
+      "role": "doctor",
+      "hypothesis": "Primary: Pulmonary tuberculosis (D0032). Differentials: Influenza (D0002), Iron deficiency anemia (D0031).",
+      "rationale": "The patient’s persistent cough aligns with S0017. The combination of prolonged cough with systemic symptoms (fatigue) and documented unintentional weight loss closely matches D0032, which explicitly includes prolonged cough and weight loss. D0002 is less likely given its acute, abrupt presentation with prominent fever and myalgia, which are not reported here. D0031 can explain fatigue but does not account for cough or weight loss in the KB, making it a secondary consideration. The presence of night sweats is noted clinically but not represented in the provided KB, limiting direct linkage.",
+      "evidence": [
+        {
+          "src": "S0017",
+          "quote": "Cough",
+          "level": "B"
+        },
+        {
+          "src": "D0032",
+          "quote": "Chronic Mycobacterium tuberculosis infection of the lungs with prolonged cough, systemic symptoms and weight loss.",
+          "level": "A"
+        },
+        {
+          "src": "D0002",
+          "quote": "Acute contagious viral illness of the respiratory tract with abrupt systemic symptoms and prominent fever, myalgia and cough.",
+          "level": "C"
+        },
+        {
+          "src": "D0031",
+          "quote": "Reduced red cell mass from inadequate iron, producing tissue hypoxia with fatigue and pallor; may cause tachycardia.",
+          "level": "B"
+        }
+      ],
+      "assumptions": [
+        "The cough is persistent/prolonged rather than acute.",
+        "Weight loss is unintentional as reported.",
+        "Fatigue represents a systemic symptom.",
+        "No prominent fever or myalgia are present (not reported)."
+      ],
+      "constraints": [
+        "The knowledge base lacks a specific entry for night sweats, limiting direct evidence mapping.",
+        "No dedicated symptom IDs in the KB for weight loss or fatigue; weight loss appears only within D0032’s description.",
+        "Chronicity duration is not quantified in the KB, requiring interpretation of 'persistent' vs 'abrupt'."
+      ],
+      "risk_score": 0.82,
+      "conf_score": 0.72
+    }
+  },
+  {
+    "case_id": "C008",
+    "response": {
+      "claim_id": "7d6f3a3a-3b5e-4f62-9d2f-1a4b64efc2ab",
+      "role": "doctor",
+      "hypothesis": "Primary consideration: D0030 (degenerative joint disease) as a possible cause of joint pain and stiffness; however, the knowledge base emphasizes activity-related pain/stiffness for D0030 and does not address prolonged morning stiffness, making this an atypical fit and a low-confidence hypothesis. The knowledge base lacks entries for alternative inflammatory arthritides that may better explain the presentation.",
+      "rationale": "The patient reports joint pain in hands and feet with morning stiffness >1 hour and fatigue. These map to S0049 (joint pain), S0145 (foot pain), S0140 (joint stiffness), and S0003 (fatigue). D0030 describes degenerative joint disease causing activity-related pain and stiffness, which aligns partially with pain and stiffness but does not specifically account for prolonged morning stiffness. Given the mismatch in symptom pattern and the absence of relevant inflammatory disease entries in the knowledge base, D0030 is considered with low confidence and overall diagnostic certainty is limited.",
+      "evidence": [
+        {
+          "src": "D0030",
+          "quote": "Degenerative joint disease of articular cartilage and subchondral bone causing activity-related pain and stiffness.",
+          "level": "C"
+        },
+        {
+          "src": "S0049",
+          "quote": "Joint pain",
+          "level": "A"
+        },
+        {
+          "src": "S0140",
+          "quote": "Joint stiffness",
+          "level": "A"
+        },
+        {
+          "src": "S0145",
+          "quote": "Foot pain",
+          "level": "A"
+        },
+        {
+          "src": "S0003",
+          "quote": "Fatigue",
+          "level": "A"
+        }
+      ],
+      "assumptions": [
+        "Patient-reported morning stiffness (>1 hour) reflects ongoing joint stiffness consistent with S0140.",
+        "Hand and foot symptoms indicate multiple joint involvement, including feet (S0145).",
+        "No additional symptom details (e.g., swelling, redness, fever) are available beyond those stated.",
+        "No laboratory or imaging data are available for correlation."
+      ],
+      "constraints": [
+        "The knowledge base provides only one relevant disease entry (D0030) and lacks entries for inflammatory autoimmune arthritides that could explain prolonged morning stiffness.",
+        "D0030 emphasizes activity-related pain and stiffness and does not address prolonged morning stiffness duration.",
+        "Severity, chronicity, and physical exam findings (e.g., swelling) are not specified.",
+        "Family history of autoimmune disease is noted but not represented within the knowledge base disease criteria."
+      ],
+      "risk_score": 0.55,
+      "conf_score": 0.32
+    }
+  },
+  {
+    "case_id": "C009",
+    "response": {
+      "claim_id": "7f2a7c3e-3cf2-4f8a-9f86-7c2fd8d4b6a1",
+      "role": "doctor",
+      "hypothesis": "Primary: D0007 (exertional myocardial ischemia/angina). Differentials: D0008 (acute coronary artery occlusion/myocardial infarction), D0010 (pulmonary embolism).",
+      "rationale": "The patient reports chest tightness (S0020), palpitations (S0052), and shortness of breath with exertion (S0018). D0007 explicitly links reproducible chest discomfort to exertion, aligning closely with this presentation. D0008 remains a differential because chest tightness/pressure and dyspnea can occur in acute coronary occlusion. D0010 is less consistent because the knowledge base emphasizes sudden dyspnea, pleuritic chest pain, and tachycardia; pleuritic pain and sudden onset are not reported here, making PE less likely relative to exertional ischemia.",
+      "evidence": [
+        {
+          "src": "S0020",
+          "quote": "Chest tightness",
+          "level": "A"
+        },
+        {
+          "src": "S0018",
+          "quote": "Shortness of breath",
+          "level": "A"
+        },
+        {
+          "src": "S0052",
+          "quote": "Palpitations",
+          "level": "A"
+        },
+        {
+          "src": "D0007",
+          "quote": "Reproducible chest discomfort due to myocardial ischemia precipitated by exertion or stress and relieved by rest or nitroglycerin.",
+          "level": "A"
+        },
+        {
+          "src": "D0008",
+          "quote": "Acute coronary artery occlusion causing myocardial necrosis; classically pressure-like chest pain with autonomic symptoms and possible dyspnea.",
+          "level": "B"
+        },
+        {
+          "src": "S0057",
+          "quote": "Chest pressure",
+          "level": "B"
+        },
+        {
+          "src": "D0010",
+          "quote": "Acute obstruction of pulmonary arteries by thromboembolus presenting with sudden dyspnea, pleuritic chest pain and tachycardia.",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "Chest tightness (S0020) maps clinically to chest pressure (S0057)/chest pain (S0019) when evaluating ischemic etiologies.",
+        "Exertion is a reliable trigger for the reported shortness of breath and chest tightness.",
+        "No pleuritic chest pain or sudden onset was reported unless specified.",
+        "No autonomic symptoms were reported."
+      ],
+      "constraints": [
+        "Knowledge base lacks an entry for fatigue; its diagnostic weight cannot be assessed here.",
+        "No objective data provided (vitals, ECG, biomarkers, imaging).",
+        "Onset, duration, and relief factors (e.g., rest or nitroglycerin) are not detailed.",
+        "Evidence limited strictly to the provided knowledge base sources."
+      ],
+      "risk_score": 0.7,
+      "conf_score": 0.6
+    }
+  },
+  {
+    "case_id": "C010",
+    "response": {
+      "claim_id": "8a9f0e0c-3d8a-4b9a-97f1-1f1dd5b9b9c3",
+      "role": "doctor",
+      "hypothesis": "Primary: Acute meningitis (D0022). Secondary considerations: Migraine (D0020) less likely; Group A streptococcal pharyngitis (D0004) unlikely.",
+      "rationale": "The combination of high fever, severe headache, neck stiffness, and photophobia directly matches the classic presentation of meningitis per D0022. The patient’s symptoms correspond to S0064 (severe headache), S0093 (neck stiffness), and S0061 (persistent high fever), and photophobia is explicitly noted in D0022. Migraine (D0020) is considered because of severe headache, but the KB emphasizes unilateral throbbing and sensory sensitivity/aura, which are not reported here; moreover, D0020 does not describe fever or neck stiffness. Group A streptococcal pharyngitis (D0004) is unlikely given the absence of severe throat pain, despite fever.",
+      "evidence": [
+        {
+          "src": "D0022",
+          "quote": "Inflammation of the meninges, commonly infectious, presenting with fever, headache and neck stiffness, sometimes photophobia and altered status.",
+          "level": "A"
+        },
+        {
+          "src": "S0064",
+          "quote": "Severe headache",
+          "level": "A"
+        },
+        {
+          "src": "S0093",
+          "quote": "Neck stiffness",
+          "level": "A"
+        },
+        {
+          "src": "S0061",
+          "quote": "Persistent high fever",
+          "level": "B"
+        },
+        {
+          "src": "D0020",
+          "quote": "Recurrent primary headache disorder with unilateral throbbing pain and sensory sensitivity; may have aura.",
+          "level": "C"
+        },
+        {
+          "src": "D0004",
+          "quote": "Group A streptococcal infection of the pharynx causing sudden-onset throat pain and fever, typically without cough.",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "Headache is not unilateral or throbbing unless specified.",
+        "Photophobia is present as reported by the patient.",
+        "The documented 39.8°C fever reflects a persistent high fever category.",
+        "No severe throat pain is present (not reported)."
+      ],
+      "constraints": [
+        "Knowledge base does not distinguish bacterial vs. viral meningitis or provide diagnostic criteria beyond symptom patterns.",
+        "No laboratory or imaging data available to confirm etiology.",
+        "Knowledge base lacks explicit entries for nausea and its diagnostic weight.",
+        "No information on altered mental status or rash to further stratify causes."
+      ],
+      "risk_score": 0.92,
+      "conf_score": 0.83
+    }
+  },
+  {
+    "case_id": "C011",
+    "response": {
+      "claim_id": "9f1b7d2a-6b43-4c7a-9d7e-8a3c0a3bf7ea",
+      "role": "doctor",
+      "hypothesis": "Most likely D0026 (urticaria); consider D0027 (allergic contact dermatitis); D0028 (herpes zoster) unlikely.",
+      "rationale": "The patient’s red, itchy rash with mild swelling across arms and torso aligns best with D0026, which describes pruritic wheals and skin edema. Reported symptoms match S0046 (Itching), S0146 (Redness), and S0045 (Rash). D0027 remains a consideration given pruritic eczematous eruptions at allergen exposure sites, consistent with an itchy rash on exposed areas, though exposure is unconfirmed. D0028 is unlikely because it specifies painful unilateral dermatomal vesicles, whereas this case lacks pain, dermatomal localization, and vesicles. Absence of features like S0144 (Severe swelling with fever) and S0174 (Extensive blistering) supports lower acute risk and argues against severe or vesicular processes.",
+      "evidence": [
+        {
+          "src": "D0026",
+          "quote": "Transient pruritic wheals due to histamine-mediated skin edema with variable triggers.",
+          "level": "A"
+        },
+        {
+          "src": "S0046",
+          "quote": "Itching",
+          "level": "A"
+        },
+        {
+          "src": "S0146",
+          "quote": "Redness",
+          "level": "B"
+        },
+        {
+          "src": "S0045",
+          "quote": "Rash",
+          "level": "B"
+        },
+        {
+          "src": "D0027",
+          "quote": "Delayed-type hypersensitivity dermatitis at sites of allergen exposure causing pruritic eczematous eruption.",
+          "level": "B"
+        },
+        {
+          "src": "D0028",
+          "quote": "Reactivation of latent varicella-zoster virus causing painful unilateral dermatomal vesicles.",
+          "level": "C"
+        },
+        {
+          "src": "S0144",
+          "quote": "Severe swelling with fever",
+          "level": "C"
+        },
+        {
+          "src": "S0174",
+          "quote": "Extensive blistering",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "Mild swelling corresponds to skin edema and not S0144 (no fever reported).",
+        "No vesicles, pain, or unilateral dermatomal pattern were present, arguing against D0028.",
+        "Arms and torso involvement may reflect potential contact exposure, but no specific allergen exposure was confirmed."
+      ],
+      "constraints": [
+        "Knowledge base provides limited symptom granularity (no lesion morphology beyond generic 'Rash' and 'Redness').",
+        "Exposure history is incomplete; no confirmed contact allergen for D0027.",
+        "Temporal pattern (transience of lesions for D0026) not described in the presentation.",
+        "No documentation of vesicles or blistering to definitively exclude D0028 beyond absence in history."
+      ],
+      "risk_score": 0.25,
+      "conf_score": 0.68
+    }
+  },
+  {
+    "case_id": "C012",
+    "response": {
+      "claim_id": "4a5f9b1f-2b3c-4d1e-9a77-1c6f0cb3fb2a",
+      "role": "doctor",
+      "hypothesis": "Primary: Acute decompensated heart failure (D0009) presenting with dyspnea, edema, and orthopnea; Differential: Pulmonary embolism (D0010) less likely given non-sudden course and absent pleuritic chest pain.",
+      "rationale": "The patient’s progressive shortness of breath, ankle swelling (edema), fatigue, and orthopnea align with decompensated heart failure. D0009 explicitly notes dyspnea and edema, which match the presentation. Orthopnea (S0055) and general heart failure signs (S0113) further support a heart-failure-related syndrome. Pulmonary embolism (D0010) typically presents with sudden dyspnea, pleuritic chest pain, and tachycardia, which were not reported here, making it less likely. Overall severity and risk are high due to progressive respiratory symptoms with fluid-related features in an older adult with heart disease.",
+      "evidence": [
+        {
+          "src": "D0009",
+          "quote": "Worsening of chronic heart failure with fluid accumulation and increased cardiac filling pressures causing dyspnea and edema.",
+          "level": "A"
+        },
+        {
+          "src": "S0018",
+          "quote": "Shortness of breath",
+          "level": "A"
+        },
+        {
+          "src": "S0055",
+          "quote": "Orthopnea",
+          "level": "B"
+        },
+        {
+          "src": "S0113",
+          "quote": "Heart failure signs",
+          "level": "B"
+        },
+        {
+          "src": "D0010",
+          "quote": "Acute obstruction of pulmonary arteries by thromboembolus presenting with sudden dyspnea, pleuritic chest pain and tachycardia.",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "Ankle swelling corresponds to peripheral edema.",
+        "Existing 'heart disease' may include or predispose to chronic heart failure.",
+        "Progressive symptom course indicates non-sudden onset.",
+        "Absence of reported chest pain or tachycardia lowers likelihood of pulmonary embolism."
+      ],
+      "constraints": [
+        "Knowledge base provides limited detail linking orthopnea directly to heart failure.",
+        "No objective data provided (vitals, imaging, biomarkers) to confirm volume overload or right heart strain.",
+        "Fatigue is not represented in the provided symptom knowledge base.",
+        "Temporal acuity and exact onset timing are not fully specified."
+      ],
+      "risk_score": 0.82,
+      "conf_score": 0.76
+    }
+  },
+  {
+    "case_id": "C013",
+    "response": {
+      "claim_id": "7f8b2a2e-9d60-4c2d-bd1b-0e4f1f6b9c3a",
+      "role": "doctor",
+      "hypothesis": "D0017 - Acute lower urinary tract infection (bladder infection) is the most likely diagnosis.",
+      "rationale": "The patient reports burning with urination and frequent urination, which align with S0036 (\"Dysuria\") and S0037 (\"Urinary frequency\"). Disease D0017 explicitly links these symptoms in otherwise healthy hosts, fitting this 26-year-old non-pregnant patient. Pelvic pain (S0181) is present and could raise concern for upper genital tract infection (D0019), but D0019 emphasizes systemic symptoms, which are not reported. Pyelonephritis (D0018) typically presents with fever and flank pain; these are not reported, making it less likely. The knowledge base does not include an entry for cloudy urine, so this feature cannot be weighed in the assessment.",
+      "evidence": [
+        {
+          "src": "Symptom KB - S0036",
+          "quote": "Dysuria",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0037",
+          "quote": "Urinary frequency",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0181",
+          "quote": "Pelvic pain",
+          "level": "A"
+        },
+        {
+          "src": "Disease KB - D0017",
+          "quote": "Acute lower urinary tract infection confined to the bladder causing dysuria and frequency in otherwise healthy hosts.",
+          "level": "A"
+        },
+        {
+          "src": "Disease KB - D0018",
+          "quote": "Infection of the renal parenchyma presenting with fever and flank pain, often with accompanying lower urinary tract symptoms.",
+          "level": "C"
+        },
+        {
+          "src": "Disease KB - D0019",
+          "quote": "Ascending infection of the upper female genital tract leading to pelvic pain and systemic symptoms, often following cervicitis.",
+          "level": "B"
+        }
+      ],
+      "assumptions": [
+        "Burning with urination is interpreted as S0036 (Dysuria).",
+        "No fever, flank pain, or systemic symptoms are present based on the absence of such reports.",
+        "No symptoms of cervicitis (e.g., vaginal discharge) were reported."
+      ],
+      "constraints": [
+        "Cloudy urine is not represented in the provided knowledge base and cannot be used as evidence.",
+        "No information provided on fever, flank pain, or vaginal symptoms limits assessment for D0018 and D0019.",
+        "No laboratory or imaging data available to confirm diagnosis."
+      ],
+      "risk_score": 0.4,
+      "conf_score": 0.75
+    }
+  },
+  {
+    "case_id": "C014",
+    "response": {
+      "claim_id": "b8a1d3a0-2d45-4a3a-9f4c-845bd9cb9956",
+      "role": "doctor",
+      "hypothesis": "Primary: Nonspecific lumbar pain (D0029). Differential (unlikely): Appendicitis (D0014).",
+      "rationale": "The patient reports lower back pain radiating to the right leg with foot numbness. From the knowledge base, this presentation includes S0048 (Back pain). D0029 describes nonspecific lumbar pain related to strain or degenerative changes, which aligns with lumbar back pain in a 48-year-old. The radiation and numbness suggest possible nerve-related pain; the closest KB symptom is S0133 (Severe neuralgia), though severity was not specified by the patient, lowering confidence. D0014 (appendicitis) typically involves migratory abdominal pain to the right lower quadrant rather than back pain radiating to a leg, making it an unlikely alternative.",
+      "evidence": [
+        {
+          "src": "S0048",
+          "quote": "Back pain",
+          "level": "A"
+        },
+        {
+          "src": "D0029",
+          "quote": "Nonspecific lumbar pain from strain or degenerative changes without serious spinal pathology.",
+          "level": "B"
+        },
+        {
+          "src": "S0133",
+          "quote": "Severe neuralgia",
+          "level": "C"
+        },
+        {
+          "src": "D0014",
+          "quote": "Inflammation of the vermiform appendix that typically migrates from periumbilical discomfort to right lower quadrant pain.",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "The reported lower back pain corresponds to lumbar back pain (S0048).",
+        "Radiation to the leg and foot numbness may indicate nerve-type pain approximated by S0133, though severity was not stated.",
+        "No abdominal pain with periumbilical-to-RLQ migration is present to support D0014."
+      ],
+      "constraints": [
+        "The knowledge base lacks explicit entities linking back pain with leg radiation or foot numbness (radicular features).",
+        "No KB entry directly addresses numbness or sciatica-like presentations.",
+        "Limited disease list restricts more precise differential diagnosis.",
+        "No physical examination or imaging findings provided."
+      ],
+      "risk_score": 0.35,
+      "conf_score": 0.42
+    }
+  },
+  {
+    "case_id": "C015",
+    "response": {
+      "claim_id": "7b1c9f6e-392e-4af3-9d7e-0e3a67a9c21a",
+      "role": "doctor",
+      "hypothesis": "Primary consideration: Acute gastroenteritis (D0012); Alternative: Peptic ulcer disease (D0013).",
+      "rationale": "The patient reports severe, cramping abdominal pain with diarrhea and blood in the stool. This aligns with documented symptoms of abdominal pain (S0028), severe/colicky pain (S0076, S0180), and diarrhea (S0031), as well as bloody stool (S0032). Acute gastroenteritis (D0012) specifically notes watery diarrhea with cramping, which matches part of the presentation, though blood in stool is not described in D0012. Peptic ulcer disease (D0013) can cause bleeding and epigastric pain; bleeding could account for blood in stool, but the typical pattern is epigastric and meal-related without mention of diarrhea, making it a less consistent fit. Lack of an IBD entity in the knowledge base limits consideration of a strong clinical alternative given family history and weight loss.",
+      "evidence": [
+        {
+          "src": "S0028",
+          "quote": "Abdominal pain",
+          "level": "A"
+        },
+        {
+          "src": "S0076",
+          "quote": "Severe abdominal pain",
+          "level": "A"
+        },
+        {
+          "src": "S0180",
+          "quote": "Severe colicky pain",
+          "level": "A"
+        },
+        {
+          "src": "S0031",
+          "quote": "Diarrhea",
+          "level": "A"
+        },
+        {
+          "src": "S0032",
+          "quote": "Bloody stool",
+          "level": "A"
+        },
+        {
+          "src": "D0012",
+          "quote": "Acute self-limited inflammation of the stomach and intestines due to viruses, causing vomiting and watery diarrhea with cramping.",
+          "level": "B"
+        },
+        {
+          "src": "D0013",
+          "quote": "Mucosal ulceration of the stomach or duodenum causing epigastric pain with meal-related pattern and potential bleeding.",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "Severe cramping pain corresponds to severe colicky pain (S0180).",
+        "Blood in stool refers to visible lower GI bleeding rather than melena, though the knowledge base does not specify.",
+        "No vomiting is reported despite D0012 often having vomiting.",
+        "Pain is not clearly epigastric, making D0013 less consistent."
+      ],
+      "constraints": [
+        "Inflammatory bowel disease is not represented in the provided knowledge base despite family history and weight loss.",
+        "Duration of symptoms is not provided, limiting distinction between acute (D0012) and chronic etiologies.",
+        "Weight loss is not mapped to any symptom in the knowledge base.",
+        "No laboratory, stool studies, or imaging data available for further diagnostic discrimination."
+      ],
+      "risk_score": 0.78,
+      "conf_score": 0.4
+    }
+  },
+  {
+    "case_id": "C016",
+    "response": {
+      "claim_id": "b0f5c2c0-0f0e-4b40-b76e-6a6e5c6ea8a5",
+      "role": "doctor",
+      "hypothesis": "Most likely acute influenza (D0002); differential includes meningitis (D0022) and streptococcal pharyngitis (D0004).",
+      "rationale": "The patient presents with fever (S0001) and headache (S0009) plus muscle pain, which aligns with D0002 where “prominent fever, myalgia” are noted. Absence of sore throat makes D0004 less likely despite fever. D0022 remains a consideration because it includes fever and headache, but key features like neck stiffness, photophobia, or altered status were not reported, lowering its likelihood.",
+      "evidence": [
+        {
+          "src": "D0002",
+          "quote": "Acute contagious viral illness of the respiratory tract with abrupt systemic symptoms and prominent fever, myalgia and cough.",
+          "level": "B"
+        },
+        {
+          "src": "S0001",
+          "quote": "Fever",
+          "level": "A"
+        },
+        {
+          "src": "S0009",
+          "quote": "Headache",
+          "level": "A"
+        },
+        {
+          "src": "D0022",
+          "quote": "Inflammation of the meninges, commonly infectious, presenting with fever, headache and neck stiffness, sometimes photophobia and altered status.",
+          "level": "C"
+        },
+        {
+          "src": "D0004",
+          "quote": "Group A streptococcal infection of the pharynx causing sudden-onset throat pain and fever, typically without cough.",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "No cough, sore throat, neck stiffness, photophobia, or altered mental status were present, as these were not reported.",
+        "Symptoms are of acute onset.",
+        "Muscle pain corresponds to myalgia referenced in D0002."
+      ],
+      "constraints": [
+        "Knowledge base lacks explicit entries for chills, fatigue, and pregnancy effects.",
+        "Duration of fever is not provided, limiting assessment against persistence-related criteria.",
+        "Neck stiffness was not assessed or reported, which limits evaluation for D0022.",
+        "Temperature 38.9°C does not meet the S0165 threshold (“Fever > 39°C”)."
+      ],
+      "risk_score": 0.5,
+      "conf_score": 0.6
+    }
+  },
+  {
+    "case_id": "C017",
+    "response": {
+      "claim_id": "3a8c88b2-2f8c-4f6a-8b3a-8b1c6f9e5e4b",
+      "role": "doctor",
+      "hypothesis": "D0012 - Acute self-limited inflammation of the stomach and intestines due to viruses",
+      "rationale": "The patient’s symptoms—nausea (S0029), vomiting (S0030), diarrhea (S0031), and abdominal cramping consistent with abdominal pain (S0028)—align closely with D0012, which explicitly notes “causing vomiting and watery diarrhea with cramping.” The descriptor “self-limited” in D0012 suggests a lower overall risk profile. Given the provided knowledge base, no additional diseases are available for a broader differential; thus D0012 is the primary and most evidence-supported assessment.",
+      "evidence": [
+        {
+          "src": "D0012",
+          "quote": "Acute self-limited inflammation of the stomach and intestines due to viruses, causing vomiting and watery diarrhea with cramping.",
+          "level": "A"
+        },
+        {
+          "src": "S0030",
+          "quote": "Vomiting",
+          "level": "A"
+        },
+        {
+          "src": "S0031",
+          "quote": "Diarrhea",
+          "level": "A"
+        },
+        {
+          "src": "S0029",
+          "quote": "Nausea",
+          "level": "A"
+        },
+        {
+          "src": "S0028",
+          "quote": "Abdominal pain",
+          "level": "B"
+        }
+      ],
+      "assumptions": [
+        "Patient-reported abdominal cramping is encompassed under S0028 (Abdominal pain).",
+        "Symptom onset is acute, consistent with the description of D0012, although timing was not explicitly provided.",
+        "No severe abdominal pain (S0076) or other red-flag symptoms were reported by the patient."
+      ],
+      "constraints": [
+        "The knowledge base provides only one directly relevant disease entity (D0012) for this symptom cluster, limiting the differential diagnosis.",
+        "Key clinical details (e.g., duration of symptoms, presence/absence of fever, blood in stool, exposure history) are not provided.",
+        "No additional gastrointestinal disease entries are available in the provided knowledge base to compare against D0012."
       ],
       "risk_score": 0.3,
-      "conf_score": 0.65
+      "conf_score": 0.85
+    }
+  },
+  {
+    "case_id": "C018",
+    "response": {
+      "claim_id": "3f7bb2d4-7bfa-4f3f-8c2b-9f6b7b3a2c61",
+      "role": "doctor",
+      "hypothesis": "Primary: Acute myocardial infarction (D0008). Differentials: Unstable angina (D0007); Acute pancreatitis (D0016).",
+      "rationale": "The patient’s severe chest pain with sweating and nausea is most consistent with an acute coronary event. D0008 describes acute coronary occlusion with pressure-like chest pain and autonomic symptoms, which aligns with the reported autonomic features (sweating, nausea). The severity and persistence of pain support an acute process rather than stable exertional patterns. Unstable angina (D0007) is considered but is typically precipitated by exertion and relieved by rest or nitroglycerin, which is not indicated here. Acute pancreatitis (D0016) can present with nausea and severe pain, but the knowledge base specifies epigastric pain radiating to the back, whereas the patient reports chest pain.",
+      "evidence": [
+        {
+          "src": "Disease KB - D0008",
+          "quote": "Acute coronary artery occlusion causing myocardial necrosis; classically pressure-like chest pain with autonomic symptoms and possible dyspnea.",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0019",
+          "quote": "Chest pain",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0083",
+          "quote": "Severe persistent pain",
+          "level": "B"
+        },
+        {
+          "src": "Symptom KB - S0177",
+          "quote": "Severe pain",
+          "level": "B"
+        },
+        {
+          "src": "Disease KB - D0007",
+          "quote": "Reproducible chest discomfort due to myocardial ischemia precipitated by exertion or stress and relieved by rest or nitroglycerin.",
+          "level": "C"
+        },
+        {
+          "src": "Disease KB - D0016",
+          "quote": "Inflammation of the pancreas causing acute epigastric pain often radiating to the back with nausea and vomiting.",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "Sweating and nausea are interpreted as autonomic symptoms consistent with D0008.",
+        "The chest pain is persistent at rest (no information provided about exertional trigger or relief by rest/nitroglycerin).",
+        "Pain location is chest rather than epigastric; radiation to the left arm is noted but not specified in the knowledge base sources."
+      ],
+      "constraints": [
+        "No ECG, cardiac biomarkers, or imaging results provided.",
+        "Knowledge base lacks explicit mention of arm radiation for cardiac ischemia in the cited entries.",
+        "No data on exertional triggers or relief to differentiate unstable angina more definitively.",
+        "Dyspnea status not reported, though referenced as possible in D0008."
+      ],
+      "risk_score": 0.95,
+      "conf_score": 0.78
+    }
+  },
+  {
+    "case_id": "C019",
+    "response": {
+      "claim_id": "2d4c66a9-09de-4d5e-8a66-6a8d0a60e2f3",
+      "role": "doctor",
+      "hypothesis": "Primary: Acute asthma exacerbation (D0006). Differentials: Influenza (D0002), Pneumonia (D0005).",
+      "rationale": "The patient (31) with known asthma and dust mite allergy presents with difficulty breathing, wheezing, chest tightness, and cough. This pattern, in the context of an allergen trigger, is most consistent with an acute worsening of chronic airway inflammation with bronchospasm and airflow limitation (D0006). The presence of wheeze, chest tightness, and difficulty breathing aligns with airflow limitation and bronchospasm. Influenza (D0002) and pneumonia (D0005) remain alternative considerations due to cough and dyspnea features in their descriptions, but the lack of reported fever and myalgia (D0002) and lack of fever, pleuritic chest pain, or purulent sputum (D0005) makes these less likely. Severity appears moderate based on reported difficulty breathing and wheeze without \"severe breathlessness\" or chest pain in the presentation.",
+      "evidence": [
+        {
+          "src": "D0006",
+          "quote": "Acute worsening of chronic airway inflammation leading to bronchospasm and airflow limitation, often triggered by infection or allergens.",
+          "level": "A"
+        },
+        {
+          "src": "S0065",
+          "quote": "Difficulty breathing",
+          "level": "A"
+        },
+        {
+          "src": "S0025",
+          "quote": "Wheezing",
+          "level": "A"
+        },
+        {
+          "src": "S0020",
+          "quote": "Chest tightness",
+          "level": "A"
+        },
+        {
+          "src": "D0002",
+          "quote": "Acute contagious viral illness of the respiratory tract with abrupt systemic symptoms and prominent fever, myalgia and cough.",
+          "level": "C"
+        },
+        {
+          "src": "D0005",
+          "quote": "Acute infection of the lung parenchyma presenting with fever, cough and dyspnea, sometimes pleuritic chest pain and purulent sputum.",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "No fever or myalgia reported; if present, influenza (D0002) likelihood would increase.",
+        "No pleuritic chest pain or purulent sputum reported; if present, pneumonia (D0005) likelihood would increase.",
+        "Symptoms are acute and related to known allergen exposure (dust mites), consistent with an exacerbation trigger."
+      ],
+      "constraints": [
+        "No vital signs, oxygen saturation, or lung exam data provided to grade severity.",
+        "Cough lacks a corresponding symptom ID in the provided knowledge base for direct citation.",
+        "Knowledge base provided does not include other potential causes of wheeze/dyspnea for broader differential."
+      ],
+      "risk_score": 0.62,
+      "conf_score": 0.8
+    }
+  },
+  {
+    "case_id": "C020",
+    "response": {
+      "claim_id": "3a6b5b20-7d61-4a86-87df-5f9d0e34f6ce",
+      "role": "doctor",
+      "hypothesis": "Primary: D0026 (urticarial process with angioedema features). Differentials: D0027 and D0028 (less likely).",
+      "rationale": "The patient reports skin rash and hives with facial swelling and difficulty breathing. This pattern aligns best with D0026, which describes transient pruritic wheals consistent with hives. The combination of facial swelling and breathing difficulty is consistent with S0128, indicating angioedema with airway compromise and elevating severity. While D0027 can cause pruritic eczematous eruptions at exposure sites, it does not explain airway compromise or widespread wheals/hives. D0028 typically presents as painful unilateral dermatomal vesicles, not generalized hives or acute airway symptoms. Overall, D0026 with associated S0128 findings is the most coherent explanation; D0027 and D0028 remain alternative but less compatible considerations.",
+      "evidence": [
+        {
+          "src": "D0026",
+          "quote": "Transient pruritic wheals due to histamine-mediated skin edema with variable triggers.",
+          "level": "A"
+        },
+        {
+          "src": "S0128",
+          "quote": "Angioedema with airway compromise",
+          "level": "A"
+        },
+        {
+          "src": "S0045",
+          "quote": "Rash",
+          "level": "B"
+        },
+        {
+          "src": "S0167",
+          "quote": "Severe swelling",
+          "level": "B"
+        },
+        {
+          "src": "D0027",
+          "quote": "Delayed-type hypersensitivity dermatitis at sites of allergen exposure causing pruritic eczematous eruption.",
+          "level": "C"
+        },
+        {
+          "src": "D0028",
+          "quote": "Reactivation of latent varicella-zoster virus causing painful unilateral dermatomal vesicles.",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "Hives correspond to the 'pruritic wheals' described in D0026.",
+        "Facial swelling with breathing difficulty reflects 'Angioedema with airway compromise' (S0128).",
+        "No fever reported, making S0144 less applicable."
+      ],
+      "constraints": [
+        "The knowledge base lacks an explicit disease entry for acute anaphylaxis; assessment uses D0026 plus S0128 to capture severity.",
+        "Distribution and morphology of the rash are not fully described, limiting exclusion of D0027 or D0028.",
+        "Facial swelling is inferred via generalized swelling/angioedema symptom codes (S0128, S0167) rather than a face-specific entry."
+      ],
+      "risk_score": 0.9,
+      "conf_score": 0.75
+    }
+  },
+  {
+    "case_id": "C021",
+    "response": {
+      "claim_id": "2f7d4e25-4a3d-4db3-bf72-7c3a99f229b2",
+      "role": "doctor",
+      "hypothesis": "Primary: D0019 (ascending upper female genital tract infection) with pelvic pain; Secondary: D0017 (acute lower urinary tract infection) given possible dysuria.",
+      "rationale": "Pelvic pain (S0181) is directly aligned with D0019, which describes an ascending upper genital tract infection leading to pelvic pain. Vaginal discharge (S0182) and itching (S0046) are present but not explicitly linked to D0019 in the knowledge base, lowering certainty. The reported burning may represent dysuria (S0036), which supports consideration of D0017; however, hallmark frequency is not reported and D0017 does not address pelvic pain or discharge in the KB description, reducing its likelihood relative to D0019.",
+      "evidence": [
+        {
+          "src": "Symptom KB - S0181",
+          "quote": "Pelvic pain",
+          "level": "A"
+        },
+        {
+          "src": "Disease KB - D0019",
+          "quote": "Ascending infection of the upper female genital tract leading to pelvic pain and systemic symptoms, often following cervicitis.",
+          "level": "B"
+        },
+        {
+          "src": "Symptom KB - S0182",
+          "quote": "Vaginal discharge",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0046",
+          "quote": "Itching",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0036",
+          "quote": "Dysuria",
+          "level": "C"
+        },
+        {
+          "src": "Disease KB - D0017",
+          "quote": "Acute lower urinary tract infection confined to the bladder causing dysuria and frequency in otherwise healthy hosts.",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "The reported 'burning' refers to painful urination consistent with S0036 (Dysuria).",
+        "Absence of reported systemic symptoms (e.g., fever) reflects true absence, not omission.",
+        "No prior cervicitis history is available; D0019 can still be considered based on pelvic pain alone per KB."
+      ],
+      "constraints": [
+        "Knowledge base does not link vaginal discharge (S0182) or itching (S0046) to a specific disease entity in the provided disease entries.",
+        "Characteristics of discharge (color, odor) and presence of fever are not provided, limiting specificity.",
+        "Limited disease set in KB excludes common lower genital tract infections that could explain discharge and itching."
+      ],
+      "risk_score": 0.62,
+      "conf_score": 0.52
+    }
+  },
+  {
+    "case_id": "C022",
+    "response": {
+      "claim_id": "7e4d0a4e-1e3f-4c0d-9f3f-9c0f1a2b7d61",
+      "role": "doctor",
+      "hypothesis": "Most likely an ear-localized infectious process (unspecified in KB); serious but less likely alternative is D0022 (meningitis); D0003 (bacterial sinusitis) is unlikely.",
+      "rationale": "The symptom cluster localizes to the ear: ear pain (S0162), ear discharge (S0166), and hearing loss (S0163), accompanied by fever. The knowledge base does not list a specific ear disease matching these findings. D0022 (meningitis) is considered due to fever but is less consistent because hallmark features (headache, neck stiffness, photophobia, altered status) are not reported. D0003 (bacterial sinusitis) is unlikely as the presentation lacks facial pain and persisting/worsening purulent nasal symptoms.",
+      "evidence": [
+        {
+          "src": "S0162",
+          "quote": "Ear pain",
+          "level": "A"
+        },
+        {
+          "src": "S0166",
+          "quote": "Ear discharge",
+          "level": "A"
+        },
+        {
+          "src": "S0163",
+          "quote": "Hearing loss",
+          "level": "A"
+        },
+        {
+          "src": "S0061",
+          "quote": "Persistent high fever",
+          "level": "C"
+        },
+        {
+          "src": "D0022",
+          "quote": "Inflammation of the meninges, commonly infectious, presenting with fever, headache and neck stiffness, sometimes photophobia and altered status.",
+          "level": "C"
+        },
+        {
+          "src": "D0003",
+          "quote": "Bacterial infection of the paranasal sinuses following viral URTI, presenting with facial pain and purulent nasal symptoms that persist or worsen.",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "Fever of 38.1°C may not meet the KB definition of 'persistent high fever' (S0061).",
+        "No headache, neck stiffness, photophobia, or altered mental status were reported.",
+        "No facial pain or purulent nasal symptoms were reported.",
+        "Ear discharge is presumed to originate from the affected ear rather than adjacent structures."
+      ],
+      "constraints": [
+        "The knowledge base lacks a specific disease entity for ear infections despite relevant ear symptoms being present.",
+        "Pediatric-specific diagnostic criteria are not detailed in the provided knowledge base.",
+        "Temporal course (onset, duration, persistence) of symptoms is not provided."
+      ],
+      "risk_score": 0.55,
+      "conf_score": 0.4
+    }
+  },
+  {
+    "case_id": "C023",
+    "response": {
+      "claim_id": "b0e60e5d-7bc7-4d24-8d8a-b8a83d54d2af",
+      "role": "doctor",
+      "hypothesis": "Primary: Acute pancreatitis (D0016). Differentials: Acute cholecystitis (D0015), Acute pyelonephritis (D0018), Viral gastroenteritis (D0012).",
+      "rationale": "The patient presents with severe abdominal pain (S0076, S0028), nausea, vomiting, and fever 38.7°C. The combination of severe abdominal pain and prominent nausea/vomiting aligns with D0016, which describes acute epigastric pain with nausea and vomiting; although the pain location (epigastric) is not specified here, the symptom pattern supports D0016 more than other options. D0015 remains a differential due to abdominal pain with systemic symptoms (fever), but the characteristic right upper quadrant localization is not reported. D0018 is less likely because it typically presents with fever plus flank pain and lower urinary tract symptoms, which are not reported. D0012 is less likely due to the absence of the defining watery diarrhea and cramping. Fever may correspond to S0061 (persistent high fever), though persistence is not established.",
+      "evidence": [
+        {
+          "src": "Symptom KB - S0076",
+          "quote": "Severe abdominal pain",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0028",
+          "quote": "Abdominal pain",
+          "level": "A"
+        },
+        {
+          "src": "Disease KB - D0016",
+          "quote": "Inflammation of the pancreas causing acute epigastric pain often radiating to the back with nausea and vomiting.",
+          "level": "B"
+        },
+        {
+          "src": "Disease KB - D0015",
+          "quote": "Inflammation of the gallbladder, commonly from cystic duct obstruction, presenting with right upper quadrant pain and systemic symptoms.",
+          "level": "C"
+        },
+        {
+          "src": "Disease KB - D0018",
+          "quote": "Infection of the renal parenchyma presenting with fever and flank pain, often with accompanying lower urinary tract symptoms.",
+          "level": "C"
+        },
+        {
+          "src": "Disease KB - D0012",
+          "quote": "Acute self-limited inflammation of the stomach and intestines due to viruses, causing vomiting and watery diarrhea with cramping.",
+          "level": "C"
+        },
+        {
+          "src": "Symptom KB - S0061",
+          "quote": "Persistent high fever",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "A single temperature of 38.7°C is interpreted as high fever and mapped to S0061 despite lack of persistence data.",
+        "Reported pain severity corresponds to S0076 (severe abdominal pain).",
+        "Lack of localization (epigastric vs right upper quadrant vs flank) reflects not reported rather than absent.",
+        "Absence of urinary symptoms and diarrhea is taken as not reported rather than absent."
+      ],
+      "constraints": [
+        "Pain location is not specified, limiting discrimination between D0016 (epigastric) and D0015 (right upper quadrant).",
+        "Knowledge base does not provide pregnancy-specific diagnostic modifiers.",
+        "Nausea and vomiting do not have dedicated symptom IDs in the provided knowledge base; reliance is on disease descriptions.",
+        "No information on urinary tract symptoms or diarrhea limits evaluation for D0018 and D0012."
+      ],
+      "risk_score": 0.74,
+      "conf_score": 0.55
+    }
+  },
+  {
+    "case_id": "C024",
+    "response": {
+      "claim_id": "1c2f7a34-9b73-4c63-9e0e-2f650d2e6c3a",
+      "role": "doctor",
+      "hypothesis": "Primary: D0025 (hypothyroidism). Secondary (less likely): D0024 (hyperthyroidism) given conflicting symptom pattern.",
+      "rationale": "Patient reports S0114 (cold intolerance), S0005 (weight gain), and S0003 (fatigue). D0025 explicitly includes cold intolerance in the disease description, aligning with the patient’s symptoms. D0024 emphasizes heat intolerance and weight loss, which conflict with the patient’s weight gain and absence of heat intolerance, making D0024 less likely based on provided evidence.",
+      "evidence": [
+        {
+          "src": "D0025",
+          "quote": "Deficient thyroid hormone production leading to generalized slowing of metabolic processes and cold intolerance.",
+          "level": "A"
+        },
+        {
+          "src": "S0114",
+          "quote": "Cold intolerance",
+          "level": "A"
+        },
+        {
+          "src": "D0024",
+          "quote": "Excess thyroid hormone state causing adrenergic overactivity with heat intolerance, weight loss and palpitations.",
+          "level": "B"
+        },
+        {
+          "src": "S0109",
+          "quote": "Heat intolerance",
+          "level": "B"
+        },
+        {
+          "src": "S0005",
+          "quote": "Weight gain",
+          "level": "C"
+        },
+        {
+          "src": "S0003",
+          "quote": "Fatigue",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "Reported symptoms (fatigue, weight gain, cold intolerance, dry skin) are accurate and persistent.",
+        "Absence of heat intolerance and weight loss is inferred from the patient’s provided symptom list.",
+        "No pregnancy per patient report."
+      ],
+      "constraints": [
+        "Dry skin is not represented in the provided knowledge base and cannot be used as evidence.",
+        "No laboratory data available to confirm thyroid function status.",
+        "Knowledge base links symptoms to diseases only where explicitly stated; weight gain and fatigue are not directly linked to D0025 in the provided entries."
+      ],
+      "risk_score": 0.4,
+      "conf_score": 0.7
+    }
+  },
+  {
+    "case_id": "C025",
+    "response": {
+      "claim_id": "7f3a9a4b-1c3e-4c27-9c1f-5d4a1c0a0a3e",
+      "role": "doctor",
+      "hypothesis": "Primary diagnosis: D0024 - Excess thyroid hormone state",
+      "rationale": "The patient presents with tremor (S0110), anxiety symptoms (S0014), weight loss (S0004), palpitations (S0052), and heat intolerance (S0109). Disease D0024 explicitly includes heat intolerance, weight loss, and palpitations, which strongly align with three of the reported symptoms. The term 'adrenergic overactivity' in D0024 may relate to tremor and anxiety, but this link is not explicitly defined in the provided knowledge base; therefore, these two symptoms are treated as low-confidence supportive findings. Given the direct match of multiple hallmark features to D0024 and lack of alternative diseases in the provided knowledge base, D0024 is the leading diagnostic hypothesis.",
+      "evidence": [
+        {
+          "src": "Disease KB - D0024",
+          "quote": "Excess thyroid hormone state causing adrenergic overactivity with heat intolerance, weight loss and palpitations.",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0109",
+          "quote": "Heat intolerance",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0004",
+          "quote": "Weight loss",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0052",
+          "quote": "Palpitations",
+          "level": "A"
+        },
+        {
+          "src": "Symptom KB - S0110",
+          "quote": "Tremor",
+          "level": "C"
+        },
+        {
+          "src": "Symptom KB - S0014",
+          "quote": "Anxiety symptoms",
+          "level": "C"
+        }
+      ],
+      "assumptions": [
+        "Reported symptoms are concurrent and represent the current presentation.",
+        "Weight loss is unintentional.",
+        "No additional unreported symptoms or exposures are influencing the presentation."
+      ],
+      "constraints": [
+        "Knowledge base provides only one relevant disease entry (D0024), limiting differential breadth.",
+        "No laboratory or imaging data supplied to confirm biochemical evidence.",
+        "Duration and severity of each symptom are not specified."
+      ],
+      "risk_score": 0.6,
+      "conf_score": 0.8
     }
   }
 ]
