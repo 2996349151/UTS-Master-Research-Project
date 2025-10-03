@@ -14,7 +14,7 @@ if __name__ == "__main__":
             raise ValueError("The cases.csv file must contain at least one case.")
         
         # Get the first case
-        chosen_case = cases[0]
+        chosen_case = cases[15]
 
         # Create a comprehensive patient query from the case data
         patient_query = f"I am experiencing the following symptoms: {chosen_case['symptoms']}"
